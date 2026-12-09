@@ -48,7 +48,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .tl>li:first-child{padding-top:0}
 .tm{font-size:14px;font-weight:600;color:var(--ink3);white-space:nowrap;padding-top:1px;font-variant-numeric:tabular-nums;letter-spacing:0}
 .tl h3{font-size:17px;line-height:1.4}
-.tl .sub{font-size:14px;color:var(--ink3);font-weight:400;margin-top:2px}
+.tl .sub{font-size:14px;color:var(--ink3);font-weight:400;margin-top:2px}.tl .all .tm{color:var(--blueink);font-weight:700}.tog{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:6px;background:var(--blue2);color:var(--blueink);font-size:12px;font-weight:700;line-height:1.5;vertical-align:2px}
 .card{background:var(--soft);border-radius:20px;overflow:hidden;margin-top:12px}
 .pic{position:relative;aspect-ratio:16/7;display:grid;place-items:center;background:var(--pb);color:var(--pc)}
 .pic i{width:64px;height:64px;border-radius:50%;background:var(--card);display:grid;place-items:center}
@@ -210,12 +210,12 @@ const PH=(k,alt)=>`<div class="ph"><img src="img/${k}.jpg" alt="${alt}" loading=
 const DAYS=[
 {d:1,date:'12/12',wd:'토',theme:'베트남 맛보기',goal:'도착해서 짐 풀고 한숨 돌린 뒤 한강변으로. 코코넛 커피 한 잔, 안터이에서 쌀국수·분짜·반쎄오처럼 가장 무난한 베트남 음식으로 첫 맛을 봐요. 마트에 들렀다 일찍 들어갑니다.',
  items:[
- {t:'08:30',h:'인천공항 집합',s:'한국 시각'},
+ {t:'08:30',h:'인천공항 집합',s:'한국 시각',all:1},
  {t:'11:10',h:'인천 출발',s:'베트남은 한국보다 2시간 느려요'},
  {t:'13:50',h:'다낭 도착',s:'패스트트랙 → 짐 찾기 → 픽업 기사 만나기'},
  {t:'15:00',h:'픽업 차량 탑승 (16인승)',s:'리조트까지 약 30분'},
  {t:'15:30',h:'퓨전 리조트 체크인',vn:'Fusion Resort & Villas Da Nang',k:'resort',ph:'fusion-resort',why:'2024년 문 연 풀빌라 리조트. 빌라마다 개인 수영장이 있고 스파엔 실내 온수 풀이 있어요. 체크인은 15시부터라 도착하면 바로 방에 들어가요. 17시까지 짐 정리하고 개인 정비. 조식·마사지 포함 숙소예요.',q:'Fusion Resort Villas Da Nang'},
- {t:'17:00',h:'로비 집합, 그랩으로 시내',s:'30~40분'},
+ {t:'17:00',h:'로비 집합, 그랩으로 시내',s:'30~40분',all:1},
  {t:'17:40',h:'안터이 대기 걸고 카페에서 기다리기',ol:'둘 중 한 곳 · 둘 다 안터이에서 걸어서 3분 안쪽',s:'안터이에 6명 대기를 먼저 걸어 두세요',opts:[{h:'웃티크',vn:'Út Tịch',d:'에어컨 방이 있고 콩카페보다 덜 붐벼요. 들어가면 자스민 차를 줘요(해바라기씨는 유료). 부모님과 앉아 있기 편한 쪽.',m:'코코넛 커피 · 망고 스무디 · 소금 커피 · 3만~6.5만 동',u:'https://maps.app.goo.gl/F3K7oyiew6kd7Ssy9'},{h:'콩카페',vn:'Cộng Cà Phê',d:'코코넛 커피로 가장 유명한 곳. 2층 한강 쪽 자리, 에어컨. 사람이 많으면 자리가 없을 수 있어요.',m:'코코넛 커피 약 6만 동 · 카카오 코코넛 · 금귤차',q:'Cong Caphe 98 Bach Dang Da Nang'}]},
  {t:'18:10',h:'저녁 · 안터이',vn:'Ăn Thôi',ph:'banh-xeo',g:'Ăn Thôi Đà Nẵng',dn:'첫째 저녁 · 가장 무난한 베트남 음식',why:'세 번의 저녁은 주제가 있어요. 첫날은 쌀국수·분짜·반쎄오처럼 <b>누구나 편하게 먹는 베트남 음식</b>으로 입맛을 엽니다. 둘째 날은 해산물, 셋째 날 호이안은 그곳에서만 먹는 별미로 이어져요.',about:'한시장 앞 한강변의 파랑·노랑 프랑스풍 2층 집. <b>미쉐린 빕 구르망</b>(2024·2025)에 뽑힌 베트남 중부 가정식 식당이에요. 에어컨이 있고, 직원이 쌈을 싸 주고 기다리는 동안 물과 부채를 줍니다.',eat:[['반쎄오 (대표 메뉴)','Bánh xèo','109,000동','banh-xeo'],['소고기 쌀국수','Phở bò','85,000동','pho-bo'],['곱창 쌀국수 (얼큰)','Phở lòng','135,000동','pho-long'],['분짜 세트','Bún chả combo','145,000동','bun-cha'],['짜조 (튀긴 춘권)','Chả giò','135,000동','cha-gio'],['월남쌈 (고이꾸온)','Gỏi cuốn','115,000동','goi-cuon'],['파인애플 볶음밥','Cơm chiên trái thơm','139,000동','com-chien-dua'],['마늘 공심채 볶음','Rau muống xào tỏi','75,000동','rau-muong'],['현지 맥주','Bia Larue','','bia','cup']],meta:'114 Bạch Đằng · 10:30~21:30 · 카드 가능(수수료 붙을 수 있음) · 6명 약 9만 원 (예산 18만 원 안)',tip:['예약','자료가 엇갈려요. 미리 전화·왓츠앱 <a href="tel:+84987824285">+84 98 782 42 85</a>로 6명 예약이 되는지 물어보세요. 안 되면 번호표를 받고 30분~1시간 기다려요 (18시 전후가 가장 붐빔).'],q:'An Thoi 114 Bach Dang Da Nang'},
  {t:'19:40',h:'롯데마트 장보기',vn:'Lotte Mart Đà Nẵng',why:'4층 식료품 마트에서 커피·과자·소스·건과일, 3층 선물 코너. 숙소에서 먹을 열대과일도.',meta:'6 Nại Nam · 07:30~22:00 · 많이 사는 것: G7 커피, 망고 젤리, 캐슈넛, 칠리소스 · 1층 환전소 · 큰 짐은 무료 보관 · 예산 15만 원',q:'Lotte Mart Da Nang'},
@@ -224,9 +224,9 @@ const DAYS=[
 {d:2,date:'12/13',wd:'일',theme:'다낭',goal:'다낭을 대표하는 바다·전망·해산물을 하루에. 마사지로 몸을 풀고 미케비치 앞에서 점심, 린응사에서 바다와 시내를 내려다본 뒤 저녁은 해산물. 일요일이라 밤엔 용다리 불쇼도 볼 수 있어요.',
  rain:'린응사는 바깥이라, 비가 오면 <a href="#place" data-go="place" data-pf="비 올 때">가볼 곳 → 비 올 때</a>에서 마음에 드는 곳을 골라 가요.',
  items:[
- {t:'~11:00',h:'조식, 수영·휴식'},
+ {t:'오전',h:'각자 자유',s:'조식·수영·휴식, 시간은 편한 대로'},
  {t:'11:00',h:'마사지 (6명)',s:'리조트 포함'},
- {t:'13:00',h:'로비 집합 → 미케비치',s:'약 25분'},
+ {t:'13:00',h:'로비 집합 → 미케비치',s:'약 25분',all:1},
  {t:'13:30',h:'점심 · 에스코 비치',vn:'Esco Beach',k:'sea',ph:'my-khe',why:'미케비치 바로 앞 비치 바. 1층은 바다 앞 야외, 2층은 에어컨 라운지예요. 바다 보면서 몇 가지 나눠 먹기.',eat:[['새우 튀김','Shrimp tempura','','shrimp-tempura'],['문어 구이','Grilled octopus','','octopus'],['에스코 버거','Esco Burger','약 180,000동','burger'],['코코넛 커피','Cà phê cốt dừa','','cafe-cot-dua','cup'],['생과일 주스·맥주','Sinh tố · Bia','5만~12만 동','sinh-to','cup']],meta:'Lô 12 Võ Nguyên Giáp · 08:00~24:00 · 피자·버거·파스타 21만~29.5만 동 · 나눠 먹으면 1인 약 1.6~2만 원 · 음식이 늦게 나온다는 후기',q:'Esco Beach Bar Lounge Da Nang',g:'Esco Beach Da Nang'},
  {t:'15:20',h:'린응사',vn:'Chùa Linh Ứng',k:'temple',ph:'linh-ung',why:'선짜 반도 언덕의 <b>67m 해수관음상</b>. 바다와 다낭 시내가 한눈에 보여요. 입장 무료.',meta:'06:00~21:00 · 어깨·무릎 가리는 옷 · 본당은 신발 벗기 · 입구에 넓은 계단 · 원숭이에게 먹이 주지 않기',q:'Chua Linh Ung Son Tra'},
  {t:'17:00',h:'니아 카페',vn:'Nia Coffee',k:'cafe',ph:'nia-coffee',why:'좁은 골목 안의 큰 정원 카페. 가운데 비단잉어 연못이 있고 2층에서 내려다봐요. 저녁 전에 앉아서 쉬기.',eat:[['블랙 아이스커피','Cà phê đen đá','','cafe-den','cup'],['크림 연유 커피','Cà phê sữa kem','','cafe-sua-da','cup'],['과일 스무디·주스','Sinh tố','','sinh-to','cup']],meta:'K3/14 Phan Thành Tài (용다리 근처 골목) · 06:30~22:30 · 음료 2만~4만 동 · 해 지면 어둡고 모기가 있어요',q:'Nia Coffee Da Nang'},
@@ -235,22 +235,22 @@ const DAYS=[
  ]},
 {d:3,date:'12/14',wd:'월',theme:'호이안',goal:'낮엔 리조트에서 쉬거나 시내 구경, 각자 편한 대로. 해 질 무렵 다 같이 호이안으로 가서 등불이 켜지는 옛 거리를 걷고, 호이안 별미로 저녁을 먹고 등불 켜진 강가에서 마무리해요.',
  items:[
- {t:'~11:00',h:'느긋하게 조식'},
+ {t:'오전',h:'각자 자유',s:'조식·수영·휴식, 시간은 편한 대로'},
  {t:'11:00',h:'마사지',s:'11시 2명 / 13시 4명'},
  {t:'12:00',h:'자유 시간',s:'17시 집합 전까지 · 쉬거나 시내 구경, 점심은 각자',k:'city',why:'쉬고 싶은 사람은 리조트에서, 걷고 싶은 사람은 시내로. 시내까지 그랩 약 25분(7인승 편도 약 20만 동)이에요. 13시에 마사지 받는 사람은 시내에 있을 시간이 짧으니 리조트 쪽을 권해요. 시내 팀은 16:15에 출발하면 17시 집합에 맞춰요.',ol:'마음대로 골라서 · 시내 네 곳은 서로 가까워요 (걷거나 차로 5분 안팎)',opts:[{h:'핑크성당',vn:'Nhà thờ Chính tòa Đà Nẵng',ph:'pink-church',d:'1923년 프랑스 시절에 지은 분홍빛 성당. 꼭대기 수탉 풍향계 때문에 「수탉 성당」이라고도 불러요. 앞마당에서 사진 찍기 좋아요.',m:'무료 · 30분 안팎 · 정문이 닫혀 있으면 옌바이 거리 쪽 문 · 한시장과 걸어서 3분',q:'Da Nang Cathedral'},{h:'한시장',vn:'Chợ Hàn',ph:'han-market',d:'다낭에서 손꼽히게 오래된 시장. 1층은 건어물·커피·과자 같은 먹거리, 2층은 옷·기념품이에요. 가족 선물 사기 좋아요.',m:'아침~저녁 · 30분~1시간 · 옷·기념품은 흥정',q:'Han Market Da Nang'},{h:'참조각박물관',vn:'Bảo tàng Điêu khắc Chăm',ph:'cham-museum',d:'1919년 문 연 세계 최대 참 조각 모음. 참파 왕국의 힌두 신상을 실내에서 시원하게 봐요.',m:'07:30~17:00 · 60,000동 · 1시간 안팎',q:'Museum of Cham Sculpture Da Nang'},{h:'다낭박물관',vn:'Bảo tàng Đà Nẵng',ph:'dn-museum',d:'2025년 한강변 옛 시청 건물로 옮긴 시 박물관. 다낭의 역사와 생활을 3개 층에서 봐요.',m:'08:00~17:00 · 50,000동 · 월요일엔 쉴 수 있어 가기 전 확인',q:'Da Nang Museum 42 Bach Dang'}]},
- {t:'17:00',h:'로비 집합 → 호이안',s:'그랩 약 25분 · 시내 팀은 16:40까지 리조트로'},
+ {t:'17:00',h:'로비 집합 → 호이안',s:'그랩 약 25분 · 시내 팀은 16:40까지 리조트로',all:1},
  {t:'17:30',h:'올드타운 + 길거리 간식',vn:'Phố cổ Hội An',k:'lantern',ph:'hoian-old',why:'노란 벽 건물이 이어진 <b>유네스코 세계유산</b>. 해가 17시 15분쯤 지니, 도착할 무렵 등불이 하나둘 켜지기 시작해요. 2024년 복원을 마친 내원교(일본교)를 보고, 간식은 6명이 한두 개씩 나눠 먹고 저녁 배는 남겨두기.',eat:[['반미 (반미 프엉)','Bánh mì','약 4만 동','banh-mi'],['쩨 (체시우)','Chè','','che'],['망고 디저트, 로띠','Xoài, Bánh roti','','xoai'],['코코넛 커피','Cà phê cốt dừa','','cafe-cot-dua','cup']],meta:'입장권 외국인 1인 120,000동 (내원교 등 몇 곳 포함, 사흘 동안 유효, 표는 들고 다니기) · 저녁에 내원교 안까지 들어갈 수 있는지는 현장 확인 · 반미 프엉(2B Phan Châu Trinh)은 저녁에 줄이 길어서 길면 건너뛰기',q:'Hoi An Ancient Town'},
  {t:'18:30',h:'저녁 · 비스 마켓',vn:"Vy's Market",k:'food',ph:'cao-lau',dn:'셋째 저녁 · 호이안 별미',why:'오늘은 호이안에서만 제대로 먹는 별미. 까오러우·화이트로즈 만두·호이안 닭밥처럼 다른 데선 보기 힘든 음식을, 길거리 음식을 한곳에 모은 푸드홀에서 골라 먹어요.',eat:[['호이안 닭밥','Cơm gà','95,000동','com-ga'],['화이트로즈 만두 (6개)','Bánh bao bánh vạc','85,000동','white-rose'],['까오러우','Cao lầu','85,000동','cao-lau'],['분팃느엉','Bún thịt nướng','85,000동','bun-thit-nuong'],['튀긴 완탕','Hoành thánh chiên','105,000동','hoanh-thanh'],['반꾸온','Bánh cuốn','105,000동','banh-cuon']],meta:'3 Nguyễn Hoàng · 09:00~21:30 (11:00부터라는 자료도) · 접시가 작아 6명이 6~8접시 나눠 먹기 · 예약은 안 받는다는 자료가 많아 일찍 가기 · 1인 3만 원 안',q:"Vy's Market Restaurant Hoi An"},
  {t:'19:45',h:'야시장 · 등불',vn:'Chợ đêm Hội An',k:'lantern',ph:'lantern-boat',why:'해가 지면 골목과 강을 채우는 등불. 야시장(응우옌호앙 거리)은 구경 삼아 한 바퀴. 작은 배에서 소원초를 띄우는 <b>소원배</b>는 타고 싶으면 타요.',meta:'소원배(선택) · 배 한 척 최대 5명이라 2척 · 1~3인 배 약 15만~17만 동, 4~5인 약 20만~22만 동 · 소원초 개당 약 1만 동 · 강변 공식 매표소에서 · 15~20분',q:'Hoi An Night Market'},
  {t:'20:45',h:'그랩으로 리조트',s:'21:15 도착'}
  ]},
-{d:4,date:'12/15',wd:'화',theme:'바나힐',goal:'마사지 받고 바로 바나힐로. 해발 약 1,500m 산꼭대기 유럽풍 프랑스 마을을 걷고 맥주홀에서 한잔, 맑으면 골든브리지까지. 내려와서 피자포피스에서 저녁 먹고, 리조트로 일찍 돌아와 쉬어요.',
+{d:4,date:'12/15',wd:'화',theme:'바나힐',goal:'마사지 받고 12시 30분에 모여 바나힐로. 해발 약 1,500m 산꼭대기 유럽풍 프랑스 마을을 걷고 맥주홀에서 한잔, 맑으면 골든브리지까지. 내려와서 피자포피스에서 저녁 먹고, 리조트로 일찍 돌아와 쉬어요.',
  rain:'비가 많이 오면 바나힐은 접고 시내로. <a href="#place" data-go="place" data-pf="비 올 때">가볼 곳 → 비 올 때</a>에서 골라 다니다가 17:00 피자포피스. 안개만 끼면 바나힐은 그대로 가요.',
  items:[
- {t:'~10:00',h:'느긋하게 조식',s:'늦게, 든든하게 · 점심 대신'},
- {t:'11:00',h:'마사지 (6명)'},
- {t:'12:00',h:'바로 출발 → 바나힐',s:'대절 차량 약 1시간 · 기사가 기다렸다가 저녁 식당까지'},
- {t:'13:00',h:'바나힐 · 프랑스 마을',vn:'Sun World Bà Nà Hills',k:'temple',ph:'bana-village',why:'해발 약 1,500m 산꼭대기에 유럽 중세 마을처럼 지어 놓은 테마 공원. 12월엔 안개가 잦아 골든브리지는 못 볼 수도 있지만, 구름 속 성당과 돌길 골목은 오히려 분위기가 좋아요. 놀이기구는 빼고 마을 산책, 맥주 한잔, 사진 위주로.',ol:'이렇게 보면 돼요 · 안개가 껴도 볼 수 있는 곳 위주',opts:[{h:'케이블카',vn:'Cáp treo Bà Nà',ph:'bana-cable',d:'올라가는 길부터 구경거리. 숲 위를 지나 산꼭대기까지, 안개 낀 날엔 구름 속을 지나가요.',m:'올라갈 때 약 20분',q:'Ba Na Hills cable car station'},{h:'프랑스 마을',vn:'Làng Pháp',ph:'bana-street',d:'산꼭대기에 성당·광장·돌길 골목을 유럽 마을처럼 꾸며 놓았어요. 천천히 걸으며 사진 찍기 좋은, 오늘의 중심.',m:'카페와 식당이 모여 있어 쉬어 가기 좋아요',q:'Ba Na Hills French Village'},{h:'비어플라자',vn:'Beer Plaza',ph:'bana-beer',d:'프랑스 마을 안의 큰 맥주홀. 바나힐 이름을 단 생맥주를 팔고, 공연을 하는 때도 있어요. 실내라 추운 날 쉬어 가기 좋아요.',m:'맥주 한잔하고 몸 녹이기 · 저녁은 피자포피스라 안주는 가볍게',q:'Beer Plaza Ba Na Hills'},{h:'골든브리지',vn:'Cầu Vàng',ph:'bana',d:'커다란 두 손이 떠받친 다리. 맑으면 꼭 들르고, 안개가 짙으면 건너뛰어도 돼요.',m:'날씨 보고 · 오늘 일정에선 덤',q:'Golden Bridge Ba Na Hills'}],meta:'13:00 도착 → 케이블카 약 20분 → 13:30~15:15 산 위 → 15:15 내려오기 · 입장권(케이블카 포함) 1인 약 100만 동, 미리 사 두기 · 산 위는 시내보다 5~7도 낮아 15~18도 안팎, 겉옷 필수',tip:['시간','피자포피스 예약이 17:00이라 15:45엔 바나힐을 떠나야 해요. 늦어질 것 같으면 미리 전화 <a href="tel:19006043">1900 6043</a>'],alt:'안개만 끼면 그대로 가서 프랑스 마을·비어플라자 위주로 봐요',q:'Sun World Ba Na Hills',g:'Bà Nà Hills Làng Pháp'},
+ {t:'오전',h:'각자 자유',s:'조식은 늦게, 든든하게 (점심 대신)'},
+ {t:'11:00',h:'마사지 (6명)',s:'11:50쯤 끝 · 씻고 옷 갈아입기'},
+ {t:'12:30',h:'로비 집합 → 바나힐',s:'대절 차량 약 1시간 · 기사가 기다렸다가 저녁 식당까지',all:1},
+ {t:'13:30',h:'바나힐 · 프랑스 마을',vn:'Sun World Bà Nà Hills',k:'temple',ph:'bana-village',why:'해발 약 1,500m 산꼭대기에 유럽 중세 마을처럼 지어 놓은 테마 공원. 12월엔 안개가 잦아 골든브리지는 못 볼 수도 있지만, 구름 속 성당과 돌길 골목은 오히려 분위기가 좋아요. 놀이기구는 빼고 마을 산책, 맥주 한잔, 사진 위주로.',ol:'이렇게 보면 돼요 · 안개가 껴도 볼 수 있는 곳 위주',opts:[{h:'케이블카',vn:'Cáp treo Bà Nà',ph:'bana-cable',d:'올라가는 길부터 구경거리. 숲 위를 지나 산꼭대기까지, 안개 낀 날엔 구름 속을 지나가요.',m:'올라갈 때 약 20분',q:'Ba Na Hills cable car station'},{h:'프랑스 마을',vn:'Làng Pháp',ph:'bana-street',d:'산꼭대기에 성당·광장·돌길 골목을 유럽 마을처럼 꾸며 놓았어요. 천천히 걸으며 사진 찍기 좋은, 오늘의 중심.',m:'카페와 식당이 모여 있어 쉬어 가기 좋아요',q:'Ba Na Hills French Village'},{h:'비어플라자',vn:'Beer Plaza',ph:'bana-beer',d:'프랑스 마을 안의 큰 맥주홀. 바나힐 이름을 단 생맥주를 팔고, 공연을 하는 때도 있어요. 실내라 추운 날 쉬어 가기 좋아요.',m:'맥주 한잔하고 몸 녹이기 · 저녁은 피자포피스라 안주는 가볍게',q:'Beer Plaza Ba Na Hills'},{h:'골든브리지',vn:'Cầu Vàng',ph:'bana',d:'커다란 두 손이 떠받친 다리. 맑으면 꼭 들르고, 안개가 짙으면 건너뛰어도 돼요.',m:'날씨 보고 · 오늘 일정에선 덤',q:'Golden Bridge Ba Na Hills'}],meta:'13:30 도착 → 케이블카 약 20분 → 14:00~15:15 산 위 → 15:15 내려오기 · 입장권(케이블카 포함) 1인 약 100만 동, 미리 사 두기 · 산 위는 시내보다 5~7도 낮아 15~18도 안팎, 겉옷 필수',tip:['시간','피자포피스 예약이 17:00이라 15:45엔 바나힐을 떠나야 해요. 늦어질 것 같으면 미리 전화 <a href="tel:19006043">1900 6043</a>'],alt:'안개만 끼면 그대로 가서 프랑스 마을·비어플라자 위주로 봐요',q:'Sun World Ba Na Hills',g:'Bà Nà Hills Làng Pháp'},
  {t:'15:45',h:'출발 → 시내',s:'대절 차량 약 50분 · 16:40 도착'},
  {t:'17:00',h:'저녁 · 피자포피스',vn:"Pizza 4P's",k:'pizza',ph:'pizza-burrata',why:'베트남에서 시작한 화덕 피자집. 직접 만든 부라타 치즈가 유명해요. 17:00 6명 예약.',eat:[['부라타 파르마햄 피자','Burrata Parma Ham','298,000동','pizza-burrata'],['게살 토마토크림 스파게티','Crab Tomato Cream Spaghetti','258,000동','crab-pasta'],['4치즈 피자 (꿀 찍어 먹기)','House-made 4 Cheese','248,000동','four-cheese'],['부라타 루꼴라 토마토 샐러드','Burrata Salad','194,000동','burrata-salad']],meta:'예약한 지점 확인: 인도차이나점(74 Bạch Đằng, 한강 전망) 또는 황반투점(8 Hoàng Văn Thụ, 넓음) · 예약 전화 1900 6043 · 봉사료·세금이 따로 붙을 수 있어요',q:"Pizza 4P's Da Nang"},
  {t:'18:30',h:'그랩으로 리조트',s:'19:00 도착 · 일찍 쉬기'}
@@ -258,9 +258,9 @@ const DAYS=[
 {d:5,date:'12/16',wd:'수',theme:'마무리',goal:'오전엔 마사지 받을 사람은 받고, 각자 짐 정리하며 쉬어요. 12시에 로비에서 체크아웃하고 시내는 들르지 않고 바로 공항으로. 점심은 출국 심사를 마친 뒤 공항 안에서 편하게 먹어요.',
  items:[
  {t:'전날 밤',h:'짐 미리 싸두기'},
- {t:'10:15',h:'마사지 (받을 사람만)',s:'안 받는 사람은 수영·산책·휴식'},
- {t:'11:05',h:'샤워, 짐 정리, 개인 정비'},
- {t:'12:00',h:'로비 집합 · 체크아웃',s:'퇴실 12:00'},
+ {t:'오전',h:'각자 자유',s:'조식·짐 정리, 시간은 편한 대로'},
+ {t:'10:15',h:'마사지 (받을 사람만)'},
+ {t:'12:00',h:'로비 집합 · 체크아웃',s:'퇴실 12:00',all:1},
  {t:'12:10',h:'샌딩 차량으로 바로 공항',s:'약 30분 · 시내는 들르지 않아요'},
  {t:'12:40',h:'공항 도착, 출국 수속',s:'짐 부치고 출국 심사까지 먼저 끝내기'},
  {t:'13:30',h:'점심 · 공항 안에서',vn:'Sân bay quốc tế Đà Nẵng',k:'food',ph:'dad-airport',why:'출국 심사를 마치면 2층 출국장에 식당과 카페가 모여 있어요. 시내를 오가며 지치는 대신, 짐 다 부치고 가벼운 몸으로 먹고 탑승을 기다려요. 값은 시내보다 비싼 편이에요.',ol:'먹고 싶은 곳으로 · 모두 출국 심사 뒤',opts:[{h:'퍼 24',vn:'Phở 24',d:'깔끔한 쌀국수 체인. 베트남 마지막 쌀국수 한 그릇, 음식이 빨리 나와요.',m:'쌀국수 세트 약 11만 5천~13만 동 · 08:00~22:00',q:'Pho 24 Da Nang International Airport'},{h:'신라국수',vn:'Shilla Noodles',d:'라면·잔치국수·비빔국수·김밥 같은 한국 음식. 한국 입맛이 당길 때.',m:'한 그릇 약 10달러 안팎 · 동으로 내도 돼요 · 6~7번 탑승구 사이',q:'Shilla Noodles Da Nang Airport'},{h:'크리스탈 제이드 키친',vn:'Crystal Jade Kitchen',d:'싱가포르의 광둥식 식당. 딤섬·국수·볶음밥을 자리에 앉아 천천히 먹기 좋아요.',m:'08:00~23:30 · 출국장 안쪽 식당가',q:'Crystal Jade Kitchen Da Nang International Airport'},{h:'버거킹',vn:'Burger King',d:'간단히 빨리 먹고 싶을 때.',m:'와퍼 세트 약 15달러',q:'Burger King Da Nang International Airport'}],meta:'커피는 하이랜드 커피(2층, 시내보다 1.5배쯤) · 가게 위치와 시간은 2025~2026년 후기 기준이라 그날 다를 수 있어요',q:'Da Nang International Airport Terminal 2',g:'Đà Nẵng airport international terminal restaurant'},
@@ -304,12 +304,10 @@ const FOOD=[
 ['음료','현지 맥주','Bia Larue, Huda','중부 지역 맥주','매일 저녁','cup','bia']
 ];
 const PLACE=[
-['다낭','리조트 마사지','','리조트 스파에서 하루 한 번. 실내 온수 풀도 있어요','2~5일차','resort','spa'],
 ['다낭','미케비치','Bãi biển Mỹ Khê','다낭 대표 도심 해변. 12월은 바람·파도가 세서 수영보다 산책','2일차','sea','my-khe'],
 ['다낭','린응사','Chùa Linh Ứng','67m 해수관음상과 다낭 만 전망. 무료, 어깨·무릎 가리는 옷','2일차','temple','linh-ung'],
 ['다낭','용다리 불쇼','Cầu Rồng','금·토·일 21:00, 용 머리에서 불과 물. 20:30 전에 자리 잡기','2일차 (선택)','fire','dragon-fire'],
 ['다낭','한강변 야경','Sông Hàn','박당 거리 강변 산책로에서 보는 다리 조명','1일차','city','han-river'],
-['다낭','롯데마트','Lotte Mart','과자·커피·소스 기념품 장보기. 22:00까지','1일차','market','lotte-mart'],
 ['다낭','한시장','Chợ Hàn','1층 건어물·커피·먹거리, 2층 옷·기념품. 옷·기념품은 흥정','3일차 자유 시간','market','han-market'],
 ['다낭','핑크성당','Nhà thờ Chính tòa','시내 한가운데 분홍 성당. 무료, 정문이 닫혀 있으면 뒷문(옌바이 거리)','3일차 자유 시간','church','pink-church'],
 ['다낭','참조각박물관','Bảo tàng Điêu khắc Chăm','1919년 문 연 세계 최대 참 조각 모음. 60,000동, 1시간 안팎','3일차 자유 시간','museum','cham-museum'],
@@ -393,7 +391,7 @@ const eatHTML=l=>{const t=l.some(e=>e[3]);return `<p class="lbl">꼭 먹을 것<
 const opt=o=>`<div class="opt"><div class="oh">${o.ph&&HAS.has(o.ph)?`<img class="th" src="img/${o.ph}.jpg" alt="" loading="lazy" width="56" height="56">`:''}<div class="ot"><b>${o.h}</b><span class="vn">${o.vn}</span></div><a class="mini" href="${o.u||M(o.q)}" target="_blank" rel="noopener">지도</a></div><p>${o.d}</p><p class="om">${o.m}</p></div>`;
 const dayHTML=D=>{return `
 <div class="sec hero"><p class="date">${fullDate(D)}</p><h2>${D.d}일차 · ${D.theme}</h2><p class="goal">${D.goal}</p>${D.rain?`<p class="box hrain"><b>비 오면</b>${D.rain}</p>`:''}</div>
-<div class="sec"><h3 class="h">하루 일정</h3><ol class="tl">${D.items.map(it=>`<li><div class="tm">${it.t}</div><div><h3>${it.h}</h3>${it.vn?`<div class="vn">${it.vn}</div>`:''}${it.s?`<p class="sub">${it.s}</p>`:''}${(it.k||it.ph||it.why||it.eat||it.meta||it.q||it.opts)?`<div class="card">${it.ph&&HAS.has(it.ph)?PH(it.ph,it.h.replace(/^(저녁|점심) · /,'')+' 사진'):''}<div class="cb">
+<div class="sec"><h3 class="h">하루 일정</h3><ol class="tl">${D.items.map(it=>`<li${it.all?' class="all"':''}><div class="tm">${it.t}</div><div><h3>${it.h}${it.all?'<span class="tog">다 같이</span>':''}</h3>${it.vn?`<div class="vn">${it.vn}</div>`:''}${it.s?`<p class="sub">${it.s}</p>`:''}${(it.k||it.ph||it.why||it.eat||it.meta||it.q||it.opts)?`<div class="card">${it.ph&&HAS.has(it.ph)?PH(it.ph,it.h.replace(/^(저녁|점심) · /,'')+' 사진'):''}<div class="cb">
 ${it.dn?`<p class="dn">${it.dn}</p>`:''}${it.why?`<p class="why">${it.why}</p>`:''}${it.about?`<p class="why">${it.about}</p>`:''}
 ${it.opts?`<p class="lbl">${it.ol||''}</p>${it.opts.map(opt).join('')}`:''}
 ${it.eat?eatHTML(it.eat):''}
@@ -404,7 +402,7 @@ ${it.q?`<div class="btns"><a class="map" href="${M(it.q)}" target="_blank" rel="
 
 const CITY={'다낭':' Đà Nẵng','호이안':' Hội An'};
 const tile=r=>`<div class="card">${r[6]&&HAS.has(r[6])?PH(r[6],r[1]+' 사진'):pic(r[5],1)}<div class="cb"><h3>${r[1]}</h3>${r[2]?`<div class="vn">${r[2]}</div>`:''}<p>${r[3]}</p><span class="w${r[4]?'':' no'}">${r[4]||'이번 일정엔 없음'}</span><a class="gl" href="${G(r[7]||(r[2]||r[1])+(CITY[r[0]]||''))}" target="_blank" rel="noopener">구글 최신 사진</a></div></div>`;
-const INDOOR=new Set(['리조트 마사지','롯데마트','한시장','참조각박물관','다낭박물관']);
+const INDOOR=new Set(['한시장','참조각박물관','다낭박물관']);
 const filt=(box,grid,rows,cats)=>{let cur='전체';const draw=()=>{box.innerHTML=['전체',...cats].map(c=>`<button aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');grid.innerHTML=rows.filter(r=>cur==='전체'||r[0]===cur||(cur==='비 올 때'&&INDOOR.has(r[1]))).map(tile).join('')};box.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;draw()}});draw();return c=>{cur=c;draw()}};
 filt($('#ff'),$('#fg'),FOOD,[...new Set(FOOD.map(r=>r[0]))]);
 const setPF=filt($('#pf'),$('#pg'),PLACE,['다낭','호이안','비 올 때']);
