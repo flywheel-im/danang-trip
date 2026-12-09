@@ -91,6 +91,12 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .box b{color:var(--blueink);font-weight:700;margin-right:6px}
 .box.alt b{color:var(--warn)}
 .map{display:flex;align-items:center;justify-content:center;height:48px;border-radius:14px;background:var(--blue2);color:var(--blueink);text-decoration:none;font-weight:600;font-size:15px;margin-top:4px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grid .ph{aspect-ratio:3/2}
+.gl{margin-top:10px;font-size:13px;font-weight:600;color:var(--blueink);text-decoration:none}
+.credit{padding:0 20px 24px;font-size:13px;color:var(--ink3);line-height:1.6}
+.credit summary{cursor:pointer;font-weight:600;padding:6px 0}
+.credit a{color:inherit}
 .dayrain{background:var(--chip);border-radius:16px;padding:16px;font-size:15px;color:var(--ink2);font-weight:400;line-height:1.6}
 .f{display:flex;gap:8px;overflow-x:auto;padding:0 20px 12px;scrollbar-width:none}
 .f::-webkit-scrollbar{display:none}
@@ -189,7 +195,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     <div class="sec"><h3 class="h">비 오면</h3><div id="rains"></div><p class="meta">비 오는 날은 그랩 요금이 오르고 차가 늦게 잡힙니다. 하루 이동비에 조금 여유를 두세요.</p></div>
     <p class="note">환율 1만 동 ≈ 530원(카드·환전 수수료 감안). 식당·이동 요금은 메뉴판, 후기, 판매처 가격으로 잡은 추정치입니다. 피자포피스는 메뉴 가격에 봉사료·세금이 따로 붙어요.</p>
   </section>
-  <p class="note">그림은 사진 들어갈 자리입니다. 음식 사진은 위키미디어 공용에서 자유 이용 허가된 것을 잘라 줄였고, 안터이에서 찍은 사진은 아닙니다. 사진: 반쎄오 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg" target="_blank" rel="noopener">Ser Amantio di Nicolao</a> (CC BY-SA 4.0) · 소고기 쌀국수 <a href="https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_b%C3%B2_in_a_German_restaurant_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · 곱창 쌀국수 <a href="https://commons.wikimedia.org/wiki/File:Qu%C3%A1n_ph%E1%BB%9F_Trang_%E1%BB%9F_T%C3%A2n_Qu%C3%BD_ng2th9n2022_(ph%E1%BB%9F_l%C3%B2ng_b%C3%B2).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC0) · 분짜 <a href="https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_with_chili_peppers_and_fresh_garlic.jpg" target="_blank" rel="noopener">Kiraface</a> (CC BY-SA 4.0) · 짜조 <a href="https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_gi%C3%B2_SG_(nem_r%C3%A1n_gi%C3%B2n)_%E1%BB%9F_qu%C3%A1n_b%C3%BAn_ri%C3%AAu_B%C3%A0_Ti_ng26th7n2023_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 월남쌈 <a href="https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n_at_a_Vietnamese-style_restaurant_in_Beijing_(20180103175625).jpg" target="_blank" rel="noopener">N509FZ</a> (CC BY-SA 4.0) · 파인애플 볶음밥 <a href="https://commons.wikimedia.org/wiki/File:Pineapple_fried_rice_at_Banana_Leaf_in_Milpitas,_California.jpg" target="_blank" rel="noopener">Grendelkhan</a> (CC BY-SA 4.0) · 공심채 볶음 <a href="https://commons.wikimedia.org/wiki/File:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi_(th%C3%A1ng_9_n%C4%83m_2018)_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (Public domain)</p>
+  <details class="credit"><summary>사진 출처</summary><p>위키미디어 공용에서 자유 이용 허가된 사진을 잘라 줄여 썼습니다. 그 식당에서 찍은 사진은 아니에요. 가게의 지금 모습은 「구글 최신 사진」으로 보세요.</p><p>반쎄오 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg" target="_blank" rel="noopener">Ser Amantio di Nicolao</a> (CC BY-SA 4.0) · 퍼 <a href="https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_b%C3%B2_in_a_German_restaurant_02.jpg" target="_blank" rel="noopener">Kritzolina</a> (CC BY-SA 4.0) · 곱창 쌀국수 <a href="https://commons.wikimedia.org/wiki/File:Qu%C3%A1n_ph%E1%BB%9F_Trang_%E1%BB%9F_T%C3%A2n_Qu%C3%BD_ng2th9n2022_(ph%E1%BB%9F_l%C3%B2ng_b%C3%B2).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC0) · 분짜 <a href="https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_with_chili_peppers_and_fresh_garlic.jpg" target="_blank" rel="noopener">Kiraface</a> (CC BY-SA 4.0) · 짜조 <a href="https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_gi%C3%B2_SG_(nem_r%C3%A1n_gi%C3%B2n)_%E1%BB%9F_qu%C3%A1n_b%C3%BAn_ri%C3%AAu_B%C3%A0_Ti_ng26th7n2023_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 고이꾸온 <a href="https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n_at_a_Vietnamese-style_restaurant_in_Beijing_(20180103175625).jpg" target="_blank" rel="noopener">N509FZ</a> (CC BY-SA 4.0) · 파인애플 볶음밥 <a href="https://commons.wikimedia.org/wiki/File:Pineapple_fried_rice_at_Banana_Leaf_in_Milpitas,_California.jpg" target="_blank" rel="noopener">Grendelkhan</a> (CC BY-SA 4.0) · 공심채 볶음 <a href="https://commons.wikimedia.org/wiki/File:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi_(th%C3%A1ng_9_n%C4%83m_2018)_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (퍼블릭 도메인) · 미꽝 <a href="https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg" target="_blank" rel="noopener">Jpatokal</a> (CC BY-SA 4.0) · 분짜까 <a href="https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg" target="_blank" rel="noopener">Everyday English</a> (CC BY-SA 4.0) · 까오러우 <a href="https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg" target="_blank" rel="noopener">Chainwit.</a> (CC BY 4.0) · 분팃느엉 <a href="https://commons.wikimedia.org/wiki/File:Bun._(Combo)_-_The_Big_Bowl_2024-07-08.jpg" target="_blank" rel="noopener">Andy Li</a> (CC0) · 분보후에 <a href="https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF-Feb_2025.jpg" target="_blank" rel="noopener">TarnishedPath</a> (CC BY-SA 4.0) · 반미 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_M%C3%AC_Ph%C6%B0%E1%BB%A3ng_(2024)_-_img_04.jpg" target="_blank" rel="noopener">Chainwit.</a> (CC BY 4.0) · 껌가 <a href="https://commons.wikimedia.org/wiki/File:Com_ga_Viet_Nam_voi_ga_luoc_com_vang_va_nuoc_cham.jpg" target="_blank" rel="noopener">Taikhuong04</a> (CC BY-SA 4.0) · 껌땀 <a href="https://commons.wikimedia.org/wiki/File:D%C4%A9a_c%C6%A1m_t%E1%BA%A5m_SG_ng1th5n2022_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC0) · 넴루이 <a href="https://commons.wikimedia.org/wiki/File:Nh%C3%A0_m%C3%ACnh_L%E1%BB%85_30th4n2023_(ch%E1%BA%A1o_nem_l%E1%BB%A5i)_(1).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 다낭식 보쌈 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_tr%C3%A1ng_cu%E1%BB%91n_th%E1%BB%8Bt_heo.jpg" target="_blank" rel="noopener">Lê Huỳnh Bộ</a> (CC BY-SA 4.0) · 화이트로즈 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_bao_b%C3%A1nh_v%E1%BA%A1c_-_hoi_an_(2024).jpg" target="_blank" rel="noopener">Chainwit.</a> (CC BY 4.0) · 튀긴 완탕 <a href="https://commons.wikimedia.org/wiki/File:Fried_Wontons_Filling.jpg" target="_blank" rel="noopener">Ceeseven</a> (CC BY-SA 4.0) · 반꾸온 <a href="https://commons.wikimedia.org/wiki/File:Banh_cuon_nhan_thit_cha_lua,_Banh_Cuon_Thang_Long.jpg" target="_blank" rel="noopener">Ser Amantio di Nicolao</a> (CC BY-SA 4.0) · 반베오 <a href="https://commons.wikimedia.org/wiki/File:B%C3%A1nh_b%C3%A8o_at_Nha_Trang,_Eden_Center,_January_2025.jpg" target="_blank" rel="noopener">Ser Amantio di Nicolao</a> (CC0) · 가리비 구이 <a href="https://commons.wikimedia.org/wiki/File:S%C3%B2_%C4%91i%E1%BB%87p_n%C6%B0%E1%BB%9Bng_v%E1%BB%9Bi_%C4%91%E1%BA%ADu_ph%E1%BB%99ng_(2).jpg" target="_blank" rel="noopener">Phương Huy</a> (퍼블릭 도메인) · 맛조개 <a href="https://commons.wikimedia.org/wiki/File:B%E1%BB%AFa_c%C6%A1m_nh%C3%A0_Mheo_ng19th2n2021_(d%C4%A9a_%E1%BB%91c_m%C3%B3ng_tay_x%C3%A0o_rau_mu%E1%BB%91ng)_(2).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 반짱느엉 <a href="https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg" target="_blank" rel="noopener">Blueconcorde</a> (CC0) · 쩨 <a href="https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_%E1%BA%A9m_th%E1%BB%B1c_C%E1%BB%ADa_Vi%E1%BB%87t_th4n2023_%C4%91%E1%BA%B7c_s%E1%BA%A3n_m%C3%B3n_ch%C3%A8_Hu%E1%BA%BF_(ch%C3%A8_%C4%91%E1%BA%ADu_xanh_%C4%91%C3%A1nh).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 켐보 <a href="https://commons.wikimedia.org/wiki/File:Avocado_Ice_Cream_%26_Fruit_Chops.jpg" target="_blank" rel="noopener">Ralffralff</a> (CC BY-SA 4.0) · 망고 <a href="https://commons.wikimedia.org/wiki/File:Xoai-cat-hoa-loc.jpg" target="_blank" rel="noopener">Qnhumeow</a> (CC BY-SA 4.0) · 코코넛 커피 <a href="https://commons.wikimedia.org/wiki/File:Vietnamese_Salted_Coffee_%26_Xin_chao%27s_coconut_Coffee_-_Xin_Chao,_Eastbourne_2026-08-14.jpg" target="_blank" rel="noopener">Andy Li</a> (CC0) · 연유 커피 <a href="https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_s%E1%BB%AFa_%C4%91%C3%A1_VN.jpg" target="_blank" rel="noopener">Dương Vinh Hoàng</a> (CC BY-SA 4.0) · 스무디 <a href="https://commons.wikimedia.org/wiki/File:Praha_Bistro_Z%C3%A1meck%C3%A9_schody_Smoothies.jpg" target="_blank" rel="noopener">Uoaei1</a> (CC BY-SA 4.0) · 사탕수수 주스 <a href="https://commons.wikimedia.org/wiki/File:Sugarcane_juice_fresh.jpg" target="_blank" rel="noopener">RamyaMBA</a> (CC0) · 맥주 <a href="https://commons.wikimedia.org/wiki/File:LARUE_BEER.JPG" target="_blank" rel="noopener">LigerCommon</a> (퍼블릭 도메인) · 멸치 소스 <a href="https://commons.wikimedia.org/wiki/File:%C4%82n_qu%C3%A1n_%E1%BB%9F_P1_%C4%90%C3%B4ng_H%C3%A0,_L%E1%BB%85_2th9n2023_(ch%C3%A9n_m%E1%BA%AFm_n%C3%AAm)_(3).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 감자탕 <a href="https://commons.wikimedia.org/wiki/File:Gamja-tang_8.jpg" target="_blank" rel="noopener">bryan...</a> (CC BY-SA 2.0) · 부라타 피자 <a href="https://commons.wikimedia.org/wiki/File:(20250223)_Germany_15.jpg" target="_blank" rel="noopener">Roy Zuo</a> (CC BY-SA 4.0) · 게살 파스타 <a href="https://commons.wikimedia.org/wiki/File:Chili_crab_pasta.jpg" target="_blank" rel="noopener">Liaw Xin Ru</a> (CC BY-SA 4.0) · 치즈 피자 <a href="https://commons.wikimedia.org/wiki/File:%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F_4_%D1%81%D1%8B%D1%80_%D0%BF%D0%B8%D1%86%D1%86%D0%B0%D1%81%D1%8B.jpg" target="_blank" rel="noopener">Aiyanakk</a> (CC BY-SA 4.0) · 부라타 샐러드 <a href="https://commons.wikimedia.org/wiki/File:Burrata,_Rocket_and_Tomatoes_salad_in_Brisbane,_Australia,_2026.jpg" target="_blank" rel="noopener">Chris Olszewski</a> (CC BY-SA 4.0) · 새우 튀김 <a href="https://commons.wikimedia.org/wiki/File:Tempura_shrimp_and_vegetables_-_Massachusetts.jpg" target="_blank" rel="noopener">Daderot</a> (CC0) · 문어 구이 <a href="https://commons.wikimedia.org/wiki/File:Grilled_octopus_with_potatoes_and_chorizo_-_Cambridge,_MA.jpg" target="_blank" rel="noopener">Daderot</a> (CC0) · 버거 <a href="https://commons.wikimedia.org/wiki/File:Cheeseburger_with_fries_-_Massachusetts.jpg" target="_blank" rel="noopener">Daderot</a> (CC0) · 블랙커피 <a href="https://commons.wikimedia.org/wiki/File:C%C3%A0_Ph%C3%AA_%C4%90en_Pha_M%C3%A1y.jpg" target="_blank" rel="noopener">Lê Huỳnh Bộ</a> (CC BY-SA 4.0) · 미케비치 <a href="https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg" target="_blank" rel="noopener">Jpatokal</a> (CC BY-SA 4.0) · 린응사 <a href="https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_B%E1%BB%93_T%C3%A1t_t%E1%BA%A1i_Ch%C3%B9a_Linh_%E1%BB%A8ng,_S%C6%A1n_Tr%C3%A0,_%C4%90%C3%A0_N%E1%BA%B5ng,_th%C3%A1ng_3_n%C4%83m_2021_(2).jpg" target="_blank" rel="noopener">Phương Huy</a> (CC BY-SA 4.0) · 용다리 <a href="https://commons.wikimedia.org/wiki/File:Dragon_Bridge,_Da_Nang,_2026_04_30_Reunification_Day_anniversary.jpg" target="_blank" rel="noopener">Shenzybaby</a> (CC0) · 한강변 <a href="https://commons.wikimedia.org/wiki/File:Da_Nang_-_DaNang1492.jpg" target="_blank" rel="noopener">lumoplank</a> (CC0) · 핑크성당 <a href="https://commons.wikimedia.org/wiki/File:Da_Nang_Cathedral_20190919.jpg" target="_blank" rel="noopener">Suicasmo</a> (CC BY-SA 4.0) · 참조각박물관 <a href="https://commons.wikimedia.org/wiki/File:Ganesha,_Champa_Hindu_artwork,_Museum_of_Cham_Sculpture,_Da_Nang_Vietnam.jpg" target="_blank" rel="noopener">Ms Sarah Welch</a> (CC0) · 오행산 <a href="https://commons.wikimedia.org/wiki/File:Marble_Mountain_Hoi_An,_Da_Nang_(71468).jpg" target="_blank" rel="noopener">Andre Hospers</a> (CC BY 4.0) · 바나힐 <a href="https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg" target="_blank" rel="noopener">DvTor8303</a> (CC0) · 호이안 올드타운 <a href="https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg" target="_blank" rel="noopener">Steffen Schmitz</a> (CC BY-SA 4.0) · 내원교 <a href="https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_11.jpg" target="_blank" rel="noopener">Chainwit.</a> (CC BY 4.0) · 등불 <a href="https://commons.wikimedia.org/wiki/File:Lanterns_in_Hoi_An_3.jpg" target="_blank" rel="noopener">Christophe95</a> (CC BY-SA 4.0) · 소원배 <a href="https://commons.wikimedia.org/wiki/File:Hoi_An_by_night_(68393).jpg" target="_blank" rel="noopener">Andre Hospers</a> (CC BY 4.0) · 야시장 <a href="https://commons.wikimedia.org/wiki/File:Hoi_An_by_night.jpg" target="_blank" rel="noopener">Andre Hospers</a> (CC BY 4.0) · 바구니배 <a href="https://commons.wikimedia.org/wiki/File:Basket_Boat_and_the_Bamboo_forest_(Unsplash).jpg" target="_blank" rel="noopener">Chester Ho chesterho</a> (CC0) · 미선 유적 <a href="https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_23.jpg" target="_blank" rel="noopener">Chainwit.</a> (CC BY 4.0) · 해산물 수조 <a href="https://commons.wikimedia.org/wiki/File:Live_seafood_tanks_in_Danang.jpg" target="_blank" rel="noopener">Jpatokal</a> (CC BY-SA 4.0)</p></details>
 </main>
 
 <nav class="nav" aria-label="메뉴"><div class="wrap" id="nav"></div></nav>
@@ -197,6 +203,9 @@ body{word-break:keep-all;overflow-wrap:break-word}
 <script>
 {
 const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const G=q=>'https://www.google.com/search?udm=2&tbs=qdr:y&q='+encodeURIComponent(q);
+const HAS=new Set(['bana','banh-beo','banh-cuon','banh-mi','banh-trang-cuon','banh-trang-nuong','banh-xeo','basket-boat','bia','bun-bo-hue','bun-cha','bun-cha-ca','bun-thit-nuong','burger','burrata-salad','cafe-cot-dua','cafe-den','cafe-sua-da','cao-lau','cha-gio','cham-museum','che','chua-cau','com-chien-dua','com-ga','com-tam','crab-pasta','dragon-fire','four-cheese','gamjatang','goi-cuon','han-river','hoanh-thanh','hoian-old','kem-bo','lantern-boat','lanterns','linh-ung','mam-nem','marble','mi-quang','my-khe','my-son','nem-lui','night-market','nuoc-mia','oc-mong-tay','octopus','pho-bo','pho-long','pink-church','pizza-burrata','rau-muong','seafood-tank','shrimp-tempura','sinh-to','so-diep','white-rose','xoai']);
+const PH=(k,alt)=>`<div class="ph"><img src="img/${k}.jpg" alt="${alt}" loading="lazy"></div>`;
 const DAYS=[
 {d:1,date:'12/12',wd:'토',theme:'첫 만남',goal:'도착해서 짐 풀고 쉬다가, 저녁은 한강변에서 가장 무난한 베트남 음식으로 시작. 마트 구경 뒤 일찍 들어갑니다.',
  rain:'실내 위주라 그대로 갑니다. 한강변 산책만 줄여요.',
@@ -205,11 +214,11 @@ const DAYS=[
  {t:'11:10',h:'인천 출발',s:'베트남은 한국보다 2시간 느려요'},
  {t:'13:50',h:'다낭 도착',s:'패스트트랙 → 짐 찾기 → 픽업 기사 만나기'},
  {t:'15:00',h:'픽업 차량 탑승 (16인승)',s:'리조트까지 약 30분'},
- {t:'15:30',h:'퓨전 리조트 체크인',vn:'Fusion Resort & Villas Da Nang',k:'resort',why:'체크인은 15시부터라 도착하면 바로 방에 들어가요. 17시까지 짐 정리하고 개인 정비. 조식·마사지 포함 숙소예요.',q:'Fusion Resort Villas Da Nang'},
+ {t:'15:30',h:'퓨전 리조트 체크인',vn:'Fusion Resort & Villas Da Nang',k:'resort',ph:'fusion-resort',why:'2024년 문 연 풀빌라 리조트. 빌라마다 개인 수영장이 있고 스파엔 실내 온수 풀이 있어요. 체크인은 15시부터라 도착하면 바로 방에 들어가요. 17시까지 짐 정리하고 개인 정비. 조식·마사지 포함 숙소예요.',q:'Fusion Resort Villas Da Nang'},
  {t:'17:00',h:'로비 집합, 그랩으로 시내',s:'30~40분'},
- {t:'17:40',h:'안터이 대기 걸고 카페에서 기다리기',s:'안터이에 6명 대기를 먼저 걸어 두세요',opts:[{h:'웃티크',vn:'Út Tịch',d:'에어컨이 시원하고 콩카페보다 덜 붐벼요. 부모님과 앉아 있기 편한 쪽.',m:'코코넛 커피 · 망고 스무디 · 소금 커피 · 3만~6.5만 동',u:'https://maps.app.goo.gl/F3K7oyiew6kd7Ssy9'},{h:'콩카페',vn:'Cộng Cà Phê',d:'코코넛 스무디 커피로 가장 유명한 곳. 사람이 많으면 자리가 없을 수 있어요.',m:'코코넛 커피 · 연유 아이스커피',q:'Cong Caphe 98 Bach Dang Da Nang'}]},
- {t:'18:10',h:'저녁 · 안터이',vn:'Ăn Thôi',img:'img/an-thoi.jpg',dn:'첫째 저녁 · 가장 무난한 베트남 음식',why:'세 번의 저녁은 주제가 있어요. 첫날은 쌀국수·분짜·반쎄오처럼 <b>누구나 편하게 먹는 베트남 음식</b>으로 입맛을 엽니다. 둘째 날은 해산물, 셋째 날 호이안은 그곳에서만 먹는 별미로 이어져요.',about:'한시장 앞 한강변의 파랑·노랑 프랑스풍 2층 집. <b>미쉐린 빕 구르망</b>(2024·2025)에 뽑힌 베트남 중부 가정식 식당이에요. 에어컨이 있고, 직원이 쌈을 싸 주고 기다리는 동안 물과 부채를 줍니다.',eat:[['반쎄오 (대표 메뉴)','Bánh xèo','109,000동','banh-xeo'],['소고기 쌀국수','Phở bò','85,000동','pho-bo'],['곱창 쌀국수 (얼큰)','Phở lòng','135,000동','pho-long'],['분짜 세트','Bún chả combo','145,000동','bun-cha'],['짜조 (튀긴 춘권)','Chả giò','135,000동','cha-gio'],['월남쌈 (고이꾸온)','Gỏi cuốn','115,000동','goi-cuon'],['파인애플 볶음밥','Cơm chiên trái thơm','139,000동','com-chien-dua'],['마늘 공심채 볶음','Rau muống xào tỏi','75,000동','rau-muong'],['현지 맥주','Bia Larue','','']],meta:'114 Bạch Đằng · 10:30~21:30 · 카드 가능(수수료 붙을 수 있음) · 6명 약 9만 원 (예산 18만 원 안)',tip:['예약','자료가 엇갈려요. 미리 전화·왓츠앱 <a href="tel:+84987824285">+84 98 782 42 85</a>로 6명 예약이 되는지 물어보세요. 안 되면 번호표를 받고 30분~1시간 기다려요 (18시 전후가 가장 붐빔).'],q:'An Thoi 114 Bach Dang Da Nang',ql:'지도에서 위치·실제 사진 보기'},
- {t:'19:40',h:'롯데마트 장보기',vn:'Lotte Mart Đà Nẵng',why:'베트남 과자·커피·소스 기념품, 숙소에서 먹을 열대과일.',meta:'6 Nại Nam · 22:00까지 · 예산 15만 원',q:'Lotte Mart Da Nang'},
+ {t:'17:40',h:'안터이 대기 걸고 카페에서 기다리기',s:'안터이에 6명 대기를 먼저 걸어 두세요',opts:[{h:'웃티크',vn:'Út Tịch',d:'에어컨 방이 있고 콩카페보다 덜 붐벼요. 들어가면 자스민 차를 줘요(해바라기씨는 유료). 부모님과 앉아 있기 편한 쪽.',m:'코코넛 커피 · 망고 스무디 · 소금 커피 · 3만~6.5만 동',u:'https://maps.app.goo.gl/F3K7oyiew6kd7Ssy9'},{h:'콩카페',vn:'Cộng Cà Phê',d:'코코넛 커피로 가장 유명한 곳. 2층 한강 쪽 자리, 에어컨. 사람이 많으면 자리가 없을 수 있어요.',m:'코코넛 커피 약 6만 동 · 카카오 코코넛 · 금귤차',q:'Cong Caphe 98 Bach Dang Da Nang'}]},
+ {t:'18:10',h:'저녁 · 안터이',vn:'Ăn Thôi',ph:'banh-xeo',g:'Ăn Thôi Đà Nẵng',dn:'첫째 저녁 · 가장 무난한 베트남 음식',why:'세 번의 저녁은 주제가 있어요. 첫날은 쌀국수·분짜·반쎄오처럼 <b>누구나 편하게 먹는 베트남 음식</b>으로 입맛을 엽니다. 둘째 날은 해산물, 셋째 날 호이안은 그곳에서만 먹는 별미로 이어져요.',about:'한시장 앞 한강변의 파랑·노랑 프랑스풍 2층 집. <b>미쉐린 빕 구르망</b>(2024·2025)에 뽑힌 베트남 중부 가정식 식당이에요. 에어컨이 있고, 직원이 쌈을 싸 주고 기다리는 동안 물과 부채를 줍니다.',eat:[['반쎄오 (대표 메뉴)','Bánh xèo','109,000동','banh-xeo'],['소고기 쌀국수','Phở bò','85,000동','pho-bo'],['곱창 쌀국수 (얼큰)','Phở lòng','135,000동','pho-long'],['분짜 세트','Bún chả combo','145,000동','bun-cha'],['짜조 (튀긴 춘권)','Chả giò','135,000동','cha-gio'],['월남쌈 (고이꾸온)','Gỏi cuốn','115,000동','goi-cuon'],['파인애플 볶음밥','Cơm chiên trái thơm','139,000동','com-chien-dua'],['마늘 공심채 볶음','Rau muống xào tỏi','75,000동','rau-muong'],['현지 맥주','Bia Larue','','bia','cup']],meta:'114 Bạch Đằng · 10:30~21:30 · 카드 가능(수수료 붙을 수 있음) · 6명 약 9만 원 (예산 18만 원 안)',tip:['예약','자료가 엇갈려요. 미리 전화·왓츠앱 <a href="tel:+84987824285">+84 98 782 42 85</a>로 6명 예약이 되는지 물어보세요. 안 되면 번호표를 받고 30분~1시간 기다려요 (18시 전후가 가장 붐빔).'],q:'An Thoi 114 Bach Dang Da Nang'},
+ {t:'19:40',h:'롯데마트 장보기',vn:'Lotte Mart Đà Nẵng',why:'4층 식료품 마트에서 커피·과자·소스·건과일, 3층 선물 코너. 숙소에서 먹을 열대과일도.',meta:'6 Nại Nam · 07:30~22:00 · 많이 사는 것: G7 커피, 망고 젤리, 캐슈넛, 칠리소스 · 1층 환전소 · 큰 짐은 무료 보관 · 예산 15만 원',q:'Lotte Mart Da Nang'},
  {t:'21:45',h:'리조트 도착, 휴식'}
  ]},
 {d:2,date:'12/13',wd:'일',theme:'본격 다낭',goal:'마사지로 피로를 풀고, 바다 보며 점심, 린응사에서 전망, 저녁은 해산물 만찬.',
@@ -218,11 +227,11 @@ const DAYS=[
  {t:'~11:00',h:'조식, 수영·휴식'},
  {t:'11:00',h:'마사지 (6명)',s:'리조트 포함'},
  {t:'13:00',h:'로비 집합 → 미케비치',s:'약 25분'},
- {t:'13:30',h:'점심 · 에스코 비치',vn:'Escobar Beach',k:'sea',why:'미케비치 바로 앞 해변 바. 바다 보면서 여유롭게 가볍게.',eat:[['핑거푸드 여러 개 나눠 먹기','',''],['생과일 주스','Sinh tố',''],['맥주','Bia','']],meta:'Lô 12 Võ Nguyên Giáp · 1인 약 1.6~2만 원',rain:'실내 좌석으로',q:'Esco Beach Bar Lounge Da Nang'},
- {t:'15:20',h:'린응사',vn:'Chùa Linh Ứng',k:'temple',why:'선짜 반도 언덕의 <b>67m 해수관음상</b>. 바다와 다낭 시내가 한눈에 보여요. 입장 무료.',rain:'참조각박물관(참파 왕국 조각, 60,000동)으로. 여기서 보면 4일차엔 생략',q:'Chua Linh Ung Son Tra'},
- {t:'17:00',h:'니아 카페',vn:'Nia Coffee',k:'cafe',why:'비단잉어 연못이 있는 정원 카페. 저녁 전에 앉아서 쉬기.',meta:'K3/14 Phan Thành Tài · 22:00까지',q:'Nia Coffee Da Nang'},
- {t:'18:00',h:'저녁 · 목식당',vn:'MỘC Quán Seafood',k:'food',dn:'둘째 저녁 · 해산물',why:'첫날 무난하게 시작했으니 오늘은 해산물. 수조에서 직접 골라 구워 먹는 <b>미쉐린 선정</b> 해산물집. 18:00 6명 예약 완료(에어컨 룸).',eat:[['크레이피시 약 1.5kg','스윗칠리·마늘 반반','100g 약 173,000동'],['가리비 치즈구이','Sò điệp nướng phô mai',''],['맛조개','Ốc móng tay',''],['마늘 공심채 볶음','Rau muống xào tỏi','49,000동'],['볶음밥','Cơm chiên','']],meta:'26 Tô Hiến Thành · 1인 약 3.7만 원',q:'Moc Quan Seafood 26 To Hien Thanh'},
- {t:'21:00',h:'용다리 불쇼 (선택)',vn:'Cầu Rồng',k:'fire',why:'금·토·일 밤 9시, 용 모양 다리가 불 2분, 물 3분을 뿜어요. 사랑의 다리 쪽에서 가까이 보여요.',q:'Dragon Bridge Da Nang'}
+ {t:'13:30',h:'점심 · 에스코 비치',vn:'Esco Beach',k:'sea',ph:'my-khe',why:'미케비치 바로 앞 비치 바. 1층은 바다 앞 야외, 2층은 에어컨 라운지예요. 바다 보면서 몇 가지 나눠 먹기.',eat:[['새우 튀김','Shrimp tempura','','shrimp-tempura'],['문어 구이','Grilled octopus','','octopus'],['에스코 버거','Esco Burger','약 180,000동','burger'],['코코넛 커피','Cà phê cốt dừa','','cafe-cot-dua','cup'],['생과일 주스·맥주','Sinh tố · Bia','5만~12만 동','sinh-to','cup']],meta:'Lô 12 Võ Nguyên Giáp · 08:00~24:00 · 피자·버거·파스타 21만~29.5만 동 · 나눠 먹으면 1인 약 1.6~2만 원 · 음식이 늦게 나온다는 후기',rain:'2층 에어컨 라운지로',q:'Esco Beach Bar Lounge Da Nang',g:'Esco Beach Da Nang'},
+ {t:'15:20',h:'린응사',vn:'Chùa Linh Ứng',k:'temple',ph:'linh-ung',why:'선짜 반도 언덕의 <b>67m 해수관음상</b>. 바다와 다낭 시내가 한눈에 보여요. 입장 무료.',meta:'06:00~21:00 · 어깨·무릎 가리는 옷 · 본당은 신발 벗기 · 입구에 넓은 계단 · 원숭이에게 먹이 주지 않기',rain:'참조각박물관(참파 왕국 조각, 60,000동)으로. 여기서 보면 4일차엔 생략',q:'Chua Linh Ung Son Tra'},
+ {t:'17:00',h:'니아 카페',vn:'Nia Coffee',k:'cafe',ph:'nia-coffee',why:'좁은 골목 안의 큰 정원 카페. 가운데 비단잉어 연못이 있고 2층에서 내려다봐요. 저녁 전에 앉아서 쉬기.',eat:[['블랙 아이스커피','Cà phê đen đá','','cafe-den','cup'],['크림 연유 커피','Cà phê sữa kem','','cafe-sua-da','cup'],['과일 스무디·주스','Sinh tố','','sinh-to','cup']],meta:'K3/14 Phan Thành Tài (용다리 근처 골목) · 06:30~22:30 · 음료 2만~4만 동 · 해 지면 어둡고 모기가 있어요',q:'Nia Coffee Da Nang'},
+ {t:'18:00',h:'저녁 · 목식당',vn:'MỘC Quán Seafood',k:'food',ph:'seafood-tank',dn:'둘째 저녁 · 해산물',why:'첫날 무난하게 시작했으니 오늘은 해산물. 큰 수조에서 직접 골라 바로 요리해 주는 <b>미쉐린 가이드</b> 해산물집이에요. 장갑 낀 직원이 조개·게를 까 줘요. 18:00 6명 예약 완료(에어컨 룸).',eat:[['크레이피시(바닷가재류) 약 1.5kg','스윗칠리·마늘 반반','100g 약 16.5만~17.3만 동','seafood-tank'],['가리비 치즈구이','Sò điệp nướng phô mai','8만~10만 동','so-diep'],['맛조개','Ốc móng tay','109,000동','oc-mong-tay'],['마늘 공심채 볶음','Rau muống xào tỏi','59,000동','rau-muong'],['해산물 볶음밥','Cơm chiên hải sản','109,000동','com-chien']],meta:'26 Tô Hiến Thành · 10:30~22:30 · 해산물은 시세라 그날 값 확인 · 크레이피시 종류는 현장에서 물어보기 · 1인 약 3.7만 원',q:'Moc Quan Seafood 26 To Hien Thanh',g:'MỘC Quán Seafood Đà Nẵng'},
+ {t:'21:00',h:'용다리 불쇼 (선택)',vn:'Cầu Rồng',k:'fire',ph:'dragon-fire',why:'금·토·일 밤 9시, 666m 용 모양 다리의 머리에서 불과 물이 번갈아 10~15분 나와요.',meta:'정면은 강 동쪽(쩐흥다오 거리), 박당 거리 쪽은 가깝지만 물이 튀어요 · 20:30이면 좋은 자리가 차요 · 비·강풍이면 취소',q:'Dragon Bridge Da Nang'}
  ]},
 {d:3,date:'12/14',wd:'월',theme:'쉼표, 그리고 호이안',goal:'오전은 푹 쉬고, 오후엔 호이안 옛 도시를 걸으며 간식, 별미로 저녁, 등불 야경까지.',
  rain:'올드타운은 짧게 보고 비스 마켓에 일찍 들어갑니다. 소원배는 뺍니다.',
@@ -230,9 +239,9 @@ const DAYS=[
  {t:'~11:00',h:'느긋하게 조식'},
  {t:'11:00',h:'마사지',s:'11시 2명 / 13시 4명 · 점심은 리조트에서 각자'},
  {t:'15:00',h:'로비 집합 → 호이안',s:'그랩 약 25분'},
- {t:'15:30',h:'올드타운 + 길거리 간식',vn:'Phố cổ Hội An',k:'lantern',why:'노란 벽 건물이 이어진 <b>유네스코 세계유산</b>. 내원교(일본교) 보고, 6명이 한두 개씩 나눠 먹고 저녁 배는 남겨두기.',eat:[['반미 (반미 프엉)','Bánh mì',''],['쩨 (체시우)','Chè',''],['망고 디저트, 로띠','Xoài, Bánh roti',''],['코코넛 커피','Cà phê cốt dừa','']],meta:'입장권 외국인 1인 120,000동 (판매 08:00~17:00)',q:'Hoi An Ancient Town'},
- {t:'17:30',h:'저녁 · 비스 마켓',vn:"Vy's Market",k:'food',dn:'셋째 저녁 · 호이안 별미',why:'오늘은 호이안에서만 제대로 먹는 별미. 까오러우·화이트로즈 만두·호이안 닭밥처럼 다른 데선 보기 힘든 음식을, 길거리 음식을 한곳에 모은 푸드홀에서 골라 먹어요.',eat:[['호이안 닭밥','Cơm gà','95,000동'],['화이트로즈 만두','Bánh bao bánh vạc','85,000동'],['까오러우','Cao lầu','85,000동'],['분팃느엉','Bún thịt nướng','85,000동'],['튀긴 완탕','Hoành thánh chiên','105,000동'],['반꾸온','Bánh cuốn','105,000동']],meta:'3 Nguyễn Hoàng · 11:00~21:30 · 1인 3만 원 안 · 예약 확인 필요',q:"Vy's Market Restaurant Hoi An"},
- {t:'19:00',h:'야시장 · 등불 · 소원배',vn:'Chợ đêm Hội An',k:'lantern',why:'해가 지면 골목과 강을 채우는 등불. 작은 배에서 소원초를 띄워요.',meta:'소원배 2척 + 소원초 약 35만 동',rain:'소원배는 뺍니다',q:'Hoi An Night Market'},
+ {t:'15:30',h:'올드타운 + 길거리 간식',vn:'Phố cổ Hội An',k:'lantern',ph:'hoian-old',why:'노란 벽 건물이 이어진 <b>유네스코 세계유산</b>. 2024년 복원을 마친 내원교(일본교)도 이 안에 있어요. 내원교(일본교) 보고, 6명이 한두 개씩 나눠 먹고 저녁 배는 남겨두기.',eat:[['반미 (반미 프엉)','Bánh mì','약 4만 동','banh-mi'],['쩨 (체시우)','Chè','','che'],['망고 디저트, 로띠','Xoài, Bánh roti','','xoai'],['코코넛 커피','Cà phê cốt dừa','','cafe-cot-dua','cup']],meta:'입장권 외국인 1인 120,000동 (판매 08:00~17:00, 내원교 등 몇 곳 포함, 표는 들고 다니기) · 반미 프엉은 2B Phan Châu Trinh, 17:30 이후 줄이 길어요',q:'Hoi An Ancient Town'},
+ {t:'17:30',h:'저녁 · 비스 마켓',vn:"Vy's Market",k:'food',ph:'cao-lau',dn:'셋째 저녁 · 호이안 별미',why:'오늘은 호이안에서만 제대로 먹는 별미. 까오러우·화이트로즈 만두·호이안 닭밥처럼 다른 데선 보기 힘든 음식을, 길거리 음식을 한곳에 모은 푸드홀에서 골라 먹어요.',eat:[['호이안 닭밥','Cơm gà','95,000동','com-ga'],['화이트로즈 만두 (6개)','Bánh bao bánh vạc','85,000동','white-rose'],['까오러우','Cao lầu','85,000동','cao-lau'],['분팃느엉','Bún thịt nướng','85,000동','bun-thit-nuong'],['튀긴 완탕','Hoành thánh chiên','105,000동','hoanh-thanh'],['반꾸온','Bánh cuốn','105,000동','banh-cuon']],meta:'3 Nguyễn Hoàng · 09:00~21:30 (11:00부터라는 자료도) · 접시가 작아 6명이 6~8접시 나눠 먹기 · 예약은 안 받는다는 자료가 많아 일찍 가기 · 1인 3만 원 안',q:"Vy's Market Restaurant Hoi An"},
+ {t:'19:00',h:'야시장 · 등불 · 소원배',vn:'Chợ đêm Hội An',k:'lantern',ph:'lantern-boat',why:'해가 지면 골목과 강을 채우는 등불. 작은 배에서 소원초를 띄워요. 야시장(응우옌호앙 거리)에서 간식 한두 개.',eat:[['반짱느엉 (베트남 피자)','Bánh tráng nướng','1.5만~5만 동','banh-trang-nuong']],meta:'배 한 척 최대 5명이라 2척 · 1~3인 배 약 15만~17만 동, 4~5인 약 20만~22만 동 · 소원초 개당 약 1만 동 · 강변 공식 매표소에서 · 15~20분',rain:'소원배는 뺍니다',q:'Hoi An Night Market'},
  {t:'20:15',h:'그랩으로 리조트',s:'20:45 도착'}
  ]},
 {d:4,date:'12/15',wd:'화',theme:'다낭 속으로',goal:'한식으로 한 번 쉬어 가고, 박물관 두 곳과 한시장에서 다낭 생활을 본 뒤 피자포피스로 마무리.',
@@ -240,11 +249,11 @@ const DAYS=[
  items:[
  {t:'11:00',h:'마사지 (6명)'},
  {t:'13:00',h:'로비 집합 → 롯데마트',s:'약 25분'},
- {t:'13:30',h:'점심 · 한사리 감자탕',k:'food',why:'여행 중간에 한식으로 한 번 쉬어 가기. 롯데마트 2층.',eat:[['감자탕','',''],['뼈구이','','']],meta:'저녁이 17시라 양은 적당히 · 못 산 건 아래층 마트에서',q:'Lotte Mart Da Nang'},
- {t:'14:30',h:'참조각박물관',vn:'Bảo tàng Điêu khắc Chăm',k:'museum',why:'참파 왕국의 힌두 조각 모음. 2일차에 이미 봤으면 생략.',meta:'2 Tháng 9 · 07:30~17:00 · 60,000동',q:'Museum of Cham Sculpture Da Nang'},
- {t:'15:20',h:'다낭박물관',vn:'Bảo tàng Đà Nẵng',k:'museum',why:'다낭의 역사와 생활. 2025년 옛 시청 건물로 옮겼어요.',meta:'입구 31 Trần Phú · 화~토 08:00~17:00 · 50,000동',q:'Bao tang Da Nang 42 Bach Dang'},
- {t:'16:05',h:'한시장 + 핑크성당',vn:'Chợ Hàn',k:'market',why:'1층 건과일·커피·기념품, 2층 옷. 앞에 있는 분홍 성당에서 사진.',meta:'119 Trần Phú · 흥정은 부른 값의 70~80% · 18:30부터 닫기 시작',q:'Han Market Da Nang'},
- {t:'17:00',h:'저녁 · 피자포피스',vn:"Pizza 4P's",k:'pizza',why:'베트남에서 시작한 화덕 피자집. 직접 만든 치즈가 유명해요. 17:00 6명 예약.',eat:[['부라타 파르마햄 피자','','298,000동'],['게살 토마토크림 스파게티','','254,000동'],['4치즈 피자 (꿀 찍어 먹기)','',''],['부라타 열대과일 샐러드','','135,000동~']],meta:'지점 확인 필요 · 봉사료·세금 별도',q:"Pizza 4P's Da Nang"},
+ {t:'13:30',h:'점심 · 한사리 감자탕',vn:'Hansari Gamjatang',k:'food',ph:'gamjatang',why:'여행 중간에 한식으로 한 번 쉬어 가기. 롯데마트 2층 식당가에 있어요(같은 층에 쌀국수·피자집도).',eat:[['감자탕','','','gamjatang'],['뼈구이','','','']],meta:'롯데마트 2층 · 1인 약 10만~20만 동 · 메뉴 가격은 현장 확인 · 저녁이 17시라 양은 적당히 · 못 산 건 4층 식료품 마트에서',q:'Hansari Gamjatang Lotte Mart Da Nang'},
+ {t:'14:30',h:'참조각박물관',vn:'Bảo tàng Điêu khắc Chăm',k:'museum',ph:'cham-museum',why:'1919년 문 연 <b>세계 최대 참 조각 모음</b>. 참파 왕국의 시바·가네샤 같은 힌두 신상과 국보 제단을 봐요. 2일차에 이미 봤으면 생략.',meta:'2 Tháng 9 · 07:30~17:00 · 60,000동 · 1시간 안팎',q:'Museum of Cham Sculpture Da Nang'},
+ {t:'15:20',h:'다낭박물관',vn:'Bảo tàng Đà Nẵng',k:'museum',ph:'dn-museum',why:'다낭의 역사와 생활. 2025년 4월 한강이 보이는 옛 시청 건물(1900년 완공)로 옮겼어요. 3개 층에 9개 주제, 영상 전시도 있어요.',meta:'입구 31 Trần Phú · 08:00~17:00 (쉬는 날은 자료마다 달라요) · 50,000동',q:'Bao tang Da Nang 42 Bach Dang'},
+ {t:'16:05',h:'한시장 + 핑크성당',vn:'Chợ Hàn',k:'market',ph:'pink-church',why:'1층 건어물·커피·먹거리, 2층 옷·기념품. 옷·기념품은 흥정, 식료품은 정가. 길 건너 분홍 성당에서 사진.',meta:'119 Trần Phú · 흥정은 부른 값의 70~80% · 18:30부터 닫기 시작',q:'Han Market Da Nang'},
+ {t:'17:00',h:'저녁 · 피자포피스',vn:"Pizza 4P's",k:'pizza',ph:'pizza-burrata',why:'베트남에서 시작한 화덕 피자집. 직접 만든 부라타 치즈가 유명해요. 17:00 6명 예약.',eat:[['부라타 파르마햄 피자','Burrata Parma Ham','298,000동','pizza-burrata'],['게살 토마토크림 스파게티','Crab Tomato Cream Spaghetti','258,000동','crab-pasta'],['4치즈 피자 (꿀 찍어 먹기)','House-made 4 Cheese','248,000동','four-cheese'],['부라타 루꼴라 토마토 샐러드','Burrata Salad','194,000동','burrata-salad']],meta:'예약한 지점 확인: 인도차이나점(74 Bạch Đằng, 한강 전망) 또는 황반투점(8 Hoàng Văn Thụ, 넓음) · 예약 전화 1900 6043 · 봉사료·세금이 따로 붙을 수 있어요',q:"Pizza 4P's Da Nang"},
  {t:'18:40',h:'한강변 카페',s:'아직 안 정함'},
  {t:'19:20',h:'그랩으로 리조트',s:'19:50 도착'}
  ]},
@@ -255,67 +264,67 @@ const DAYS=[
  {t:'10:15',h:'마지막 마사지 (6명)'},
  {t:'11:05',h:'샤워, 짐 마무리, 체크아웃',s:'퇴실 12:00'},
  {t:'12:00',h:'샌딩 차량으로 시내',s:'약 30분'},
- {t:'12:30',h:'점심 · 쩐',vn:'Quán Trần',k:'food',why:'다낭식 돼지고기 쌈 전문점. 수육과 채소를 라이스페이퍼에 싸서 발효 멸치 소스에 찍어 먹어요.',eat:[['다낭식 보쌈','Bánh tráng cuốn thịt heo','70,000~165,000동'],['멸치 소스','Mắm nêm','']],meta:'4 Lê Duẩn · 비싸고 고기가 적다는 최근 후기도 있음',rain:'',alt:'차가 중간에 못 서면 리조트에서 점심 먹고 12:45 출발',q:'Quan Tran 4 Le Duan Da Nang'},
+ {t:'12:30',h:'점심 · 쩐',vn:'Quán Trần',k:'food',ph:'banh-trang-cuon',why:'다낭식 돼지고기 쌈의 대표 가게. 얇게 썬 수육을 채소와 라이스페이퍼에 싸서 발효 멸치 소스(맘넴)에 찍어 먹어요. 2층 700석, 에어컨.',eat:[['다낭식 보쌈','Bánh tráng cuốn thịt heo','119,000~199,000동','banh-trang-cuon'],['멸치 소스','Mắm nêm','','mam-nem'],['미꽝 (곁들이기)','Mì Quảng','45,000~55,000동','mi-quang'],['반베오','Bánh bèo','10,000~35,000동','banh-beo']],meta:'4 Lê Duẩn · 09:00~21:00 안팎 · 비싸고 고기가 적다는 최근 후기도 있음',rain:'',alt:'차가 중간에 못 서면 리조트에서 점심 먹고 12:45 출발',q:'Quan Tran 4 Le Duan Da Nang'},
  {t:'13:30',h:'공항 도착, 출국 수속'},
  {t:'15:45',h:'다낭 출발',s:'항공권으로 시각 확인 필요'}
  ]}
 ];
 const FOOD=[
-['면','퍼','Phở','맑은 소고기 육수 쌀국수','1일차 안터이','bowl'],
-['면','곱창 쌀국수','Phở lòng','곱창을 올린 얼큰한 쌀국수, 한국 사람 입맛','1일차 안터이','bowl'],
-['면','분짜','Bún chả','숯불 돼지고기를 새콤달콤한 소스에 찍어 먹는 국수','1일차 안터이','bowl'],
-['면','미꽝','Mì Quảng','강황 넓적면에 새우·고기·땅콩을 비벼 먹는 다낭 대표 국수','','bowl'],
-['면','분짜까','Bún chả cá','생선 어묵을 올린 맑은 다낭식 국수','','bowl'],
-['면','까오러우','Cao lầu','호이안에서만 제대로 먹는 쫄깃한 비빔면','3일차 비스 마켓','bowl'],
-['면','분팃느엉','Bún thịt nướng','레몬그라스 숯불 돼지고기 비빔 국수','3일차 비스 마켓','bowl'],
-['면','분보후에','Bún bò Huế','매콤한 레몬그라스 소고기 국수','','bowl'],
-['밥·빵','반미','Bánh mì','바삭한 바게트 샌드위치','3일차 반미 프엉','bread'],
-['밥·빵','껌가','Cơm gà','강황 밥에 찢은 닭고기, 호이안 닭밥','3일차 비스 마켓','rice'],
-['밥·빵','파인애플 볶음밥','Cơm chiên trái thơm','파인애플에 담아 낸 볶음밥','1일차 안터이','rice'],
-['밥·빵','껌땀','Cơm tấm','부서진 쌀밥에 숯불 돼지갈비','','rice'],
-['쌈·전','반쎄오','Bánh xèo','바삭한 강황 쌀전, 라이스페이퍼에 싸 먹음','1일차 안터이','roll'],
-['쌈·전','짜조','Chả giò','바삭한 베트남 춘권','1일차 안터이','roll'],
-['쌈·전','넴루이','Nem lụi','레몬그라스 꼬치 돼지고기 구이','3일차 (메뉴에 있으면)','roll'],
-['쌈·전','다낭식 보쌈','Bánh tráng cuốn thịt heo','돼지 수육과 채소를 라이스페이퍼에','5일차 쩐','roll'],
-['쌈·전','고이꾸온','Gỏi cuốn','새우·채소 월남쌈','1일차 안터이','roll'],
-['만두','화이트로즈','Bánh bao bánh vạc','장미 모양 새우 만두','3일차 비스 마켓','dump'],
-['만두','튀긴 완탕','Hoành thánh chiên','바삭한 완탕에 새콤한 소스','3일차 비스 마켓','dump'],
-['만두','반꾸온','Bánh cuốn','얇은 쌀피에 고기를 만 요리','3일차 비스 마켓','dump'],
-['만두','반베오','Bánh bèo','작은 종지 쌀떡에 새우가루','','dump'],
-['해산물','크레이피시','','수조에서 골라 무게로 주문','2일차 목식당','sea'],
-['해산물','가리비 구이','Sò điệp nướng','치즈나 파기름을 올려 구움','2일차 목식당','sea'],
-['해산물','맛조개','Ốc móng tay','마늘·레몬그라스 볶음','2일차 목식당','sea'],
-['해산물','공심채 볶음','Rau muống xào tỏi','마늘 모닝글로리, 느끼함 잡기','2일차 목식당','sea'],
-['간식','반짱느엉','Bánh tráng nướng','숯불에 구운 베트남 피자','3일차 야시장 (선택)','sweet'],
-['간식','쩨','Chè','팥·과일·코코넛 밀크 디저트','3일차 체시우','sweet'],
-['간식','켐보','Kem bơ','아보카도 스무디 + 코코넛 아이스크림','','sweet'],
-['간식','망고 디저트','Xoài','생망고, 빙수, 스무디','3일차 호이안','sweet'],
-['음료','코코넛 커피','Cà phê cốt dừa','진한 커피에 코코넛 스무디','1일차 웃티크·콩카페','cup'],
-['음료','연유 아이스커피','Cà phê sữa đá','연유를 넣은 진한 커피','아무 카페','cup'],
-['음료','생과일 스무디','Sinh tố','생과일 스무디','아무 카페','cup'],
-['음료','사탕수수 주스','Nước mía','즉석에서 짜낸 사탕수수 즙','길거리 노점','cup'],
-['음료','현지 맥주','Bia Larue, Huda','중부 지역 맥주','매일 저녁','cup']
+['면','퍼','Phở','맑은 소고기 육수 쌀국수. 라임·고추·허브를 넣어 입맛대로','1일차 안터이','bowl','pho-bo'],
+['면','곱창 쌀국수','Phở lòng','곱창을 올린 얼큰한 쌀국수, 한국 사람 입맛','1일차 안터이','bowl','pho-long'],
+['면','분짜','Bún chả','숯불 돼지고기를 새콤달콤한 국물에 쌀국수와 함께 찍어 먹어요','1일차 안터이','bowl','bun-cha'],
+['면','미꽝','Mì Quảng','강황 넓적면에 새우·돼지고기·땅콩, 국물은 자작하게. 다낭 대표 국수','','bowl','mi-quang'],
+['면','분짜까','Bún chả cá','생선 어묵을 올린 맑은 다낭식 국수. 시원하고 담백','','bowl','bun-cha-ca'],
+['면','까오러우','Cao lầu','잿물에 담근 쫄깃한 면에 돼지고기·튀긴 쌀과자. 호이안 밖에선 같은 맛이 어려워요','3일차 비스 마켓','bowl','cao-lau'],
+['면','분팃느엉','Bún thịt nướng','레몬그라스 숯불 돼지고기를 얹은 비빔 쌀국수','3일차 비스 마켓','bowl','bun-thit-nuong'],
+['면','분보후에','Bún bò Huế','매콤한 레몬그라스 소고기 국수, 후에 지방 음식','','bowl','bun-bo-hue'],
+['밥·빵','반미','Bánh mì','바삭한 바게트에 파테·돼지고기·채소. 호이안 반미 프엉이 유명','3일차 반미 프엉','bread','banh-mi'],
+['밥·빵','껌가','Cơm gà','닭 육수로 지은 노란 밥에 찢은 닭고기·허브, 호이안 닭밥','3일차 비스 마켓','rice','com-ga'],
+['밥·빵','파인애플 볶음밥','Cơm chiên trái thơm','파인애플에 담아 낸 볶음밥','1일차 안터이','rice','com-chien-dua'],
+['밥·빵','껌땀','Cơm tấm','부서진 쌀밥에 숯불 돼지갈비','','rice','com-tam'],
+['쌈·전','반쎄오','Bánh xèo','바삭한 강황 쌀전에 새우·돼지고기, 라이스페이퍼와 채소에 싸 먹어요','1일차 안터이','roll','banh-xeo'],
+['쌈·전','짜조','Chả giò','바삭한 베트남 춘권. 새콤한 느억맘 소스에 찍어요','1일차 안터이','roll','cha-gio'],
+['쌈·전','넴루이','Nem lụi','레몬그라스 줄기에 감아 구운 돼지고기, 라이스페이퍼에 싸 먹어요','3일차 (메뉴에 있으면)','roll','nem-lui'],
+['쌈·전','다낭식 보쌈','Bánh tráng cuốn thịt heo','삶은 돼지고기와 채소를 라이스페이퍼에 싸서 멸치 소스에 찍어요','5일차 쩐','roll','banh-trang-cuon'],
+['쌈·전','고이꾸온','Gỏi cuốn','새우·돼지고기·채소를 생 라이스페이퍼로 만 월남쌈','1일차 안터이','roll','goi-cuon'],
+['만두','화이트로즈','Bánh bao bánh vạc','투명한 쌀피를 장미 모양으로 접은 새우 만두. 호이안 별미','3일차 비스 마켓','dump','white-rose'],
+['만두','튀긴 완탕','Hoành thánh chiên','바삭한 완탕 위에 새콤한 토마토·해산물 소스','3일차 비스 마켓','dump','hoanh-thanh'],
+['만두','반꾸온','Bánh cuốn','얇게 찐 쌀피에 고기·버섯을 말아 느억맘에 찍어요','3일차 비스 마켓','dump','banh-cuon'],
+['만두','반베오','Bánh bèo','작은 종지 쌀떡에 새우가루','','dump','banh-beo'],
+['해산물','크레이피시','','수조에서 고른 바닷가재류를 무게로 주문. 종류는 현장에서 확인','2일차 목식당','sea','seafood-tank'],
+['해산물','가리비 구이','Sò điệp nướng','치즈나 파기름을 올려 구움','2일차 목식당','sea','so-diep'],
+['해산물','맛조개','Ốc móng tay','마늘·레몬그라스 볶음','2일차 목식당','sea','oc-mong-tay'],
+['해산물','공심채 볶음','Rau muống xào tỏi','마늘 모닝글로리, 느끼함 잡기','1일차 안터이 · 2일차 목식당','sea','rau-muong'],
+['간식','반짱느엉','Bánh tráng nướng','숯불에 구운 라이스페이퍼에 계란·파·소시지, 베트남 피자','3일차 야시장 (선택)','sweet','banh-trang-nuong'],
+['간식','쩨','Chè','팥·녹두·과일·코코넛 밀크 디저트. 호이안은 검은깨 쩨도 유명','3일차 체시우','sweet','che'],
+['간식','켐보','Kem bơ','아보카도 스무디 + 코코넛 아이스크림','','sweet','kem-bo'],
+['간식','망고 디저트','Xoài','생망고, 빙수, 스무디','3일차 호이안','sweet','xoai'],
+['음료','코코넛 커피','Cà phê cốt dừa','진한 커피에 코코넛 스무디','1일차 웃티크·콩카페','cup','cafe-cot-dua'],
+['음료','연유 아이스커피','Cà phê sữa đá','연유를 넣은 진한 커피','아무 카페','cup','cafe-sua-da'],
+['음료','생과일 스무디','Sinh tố','생과일 스무디','아무 카페','cup','sinh-to'],
+['음료','사탕수수 주스','Nước mía','즉석에서 짜낸 사탕수수 즙','길거리 노점','cup','nuoc-mia'],
+['음료','현지 맥주','Bia Larue, Huda','중부 지역 맥주','매일 저녁','cup','bia']
 ];
 const PLACE=[
-['다낭','리조트 마사지','','매일 오전, 숙소 포함','2~5일차','resort'],
-['다낭','미케비치','Bãi biển Mỹ Khê','다낭 대표 해변','2일차','sea'],
-['다낭','린응사','Chùa Linh Ứng','67m 해수관음상과 바다 전망','2일차','temple'],
-['다낭','용다리 불쇼','Cầu Rồng','금·토·일 밤 9시 불과 물','2일차 (선택)','fire'],
-['다낭','한강변 야경','Sông Hàn','박당 거리의 강과 다리 조명','1일차','city'],
-['다낭','롯데마트','Lotte Mart','기념품 장보기','1일차','market'],
-['다낭','한시장','Chợ Hàn','다낭 대표 재래시장','4일차','market'],
-['다낭','핑크성당','Nhà thờ Chính tòa','한시장 앞 분홍 성당','4일차','church'],
-['다낭','참조각박물관','Bảo tàng Điêu khắc Chăm','참파 왕국 힌두 조각','2일차 비 오면 / 4일차','museum'],
-['다낭','다낭박물관','Bảo tàng Đà Nẵng','다낭의 역사와 문화','4일차','museum'],
-['다낭','오행산','Ngũ Hành Sơn','동굴 사원이 있는 대리석 산','','temple'],
-['다낭','바나힐','Bà Nà Hills','손이 받치는 골든브릿지','이번엔 제외','temple'],
-['호이안','올드타운','Phố cổ Hội An','노란 벽의 유네스코 구시가지','3일차','lantern'],
-['호이안','내원교','Chùa Cầu','지붕 덮인 일본교','3일차','lantern'],
-['호이안','등불 야경','Đèn lồng','골목과 강을 채우는 등불','3일차','lantern'],
-['호이안','소원배','Thả đèn hoa đăng','강 위에 소원초 띄우기','3일차 (맑은 날)','lantern'],
-['호이안','야시장','Chợ đêm','길거리 음식과 기념품','3일차','market'],
-['호이안','바구니배','Thúng chai','코코넛 숲 대나무 배','','sea'],
-['호이안','미선 유적','Mỹ Sơn','참파 왕국 사원 유적','','temple']
+['다낭','리조트 마사지','','리조트 스파에서 하루 한 번. 실내 온수 풀도 있어요','2~5일차','resort','spa'],
+['다낭','미케비치','Bãi biển Mỹ Khê','다낭 대표 도심 해변. 12월은 바람·파도가 세서 수영보다 산책','2일차','sea','my-khe'],
+['다낭','린응사','Chùa Linh Ứng','67m 해수관음상과 다낭 만 전망. 무료, 어깨·무릎 가리는 옷','2일차','temple','linh-ung'],
+['다낭','용다리 불쇼','Cầu Rồng','금·토·일 21:00, 용 머리에서 불과 물. 20:30 전에 자리 잡기','2일차 (선택)','fire','dragon-fire'],
+['다낭','한강변 야경','Sông Hàn','박당 거리 강변 산책로에서 보는 다리 조명','1일차','city','han-river'],
+['다낭','롯데마트','Lotte Mart','과자·커피·소스 기념품 장보기. 22:00까지','1일차','market','lotte-mart'],
+['다낭','한시장','Chợ Hàn','1층 건어물·커피·먹거리, 2층 옷·기념품. 옷·기념품은 흥정','4일차','market','han-market'],
+['다낭','핑크성당','Nhà thờ Chính tòa','시내 한가운데 분홍 성당. 무료, 정문이 닫혀 있으면 뒷문(옌바이 거리)','4일차','church','pink-church'],
+['다낭','참조각박물관','Bảo tàng Điêu khắc Chăm','1919년 문 연 세계 최대 참 조각 모음. 60,000동, 1시간 안팎','2일차 비 오면 / 4일차','museum','cham-museum'],
+['다낭','다낭박물관','Bảo tàng Đà Nẵng','2025년 옛 시청 건물로 옮긴 시 박물관. 3개 층, 50,000동','4일차','museum','dn-museum'],
+['다낭','오행산','Ngũ Hành Sơn','동굴 사원이 있는 대리석 산. 40,000동, 엘리베이터 왕복 30,000동','','temple','marble'],
+['다낭','바나힐','Bà Nà Hills','손이 받치는 골든브릿지. 외국인 1,000,000동, 이번엔 제외','이번엔 제외','temple','bana'],
+['호이안','올드타운','Phố cổ Hội An','노란 벽 건물이 이어진 유네스코 구시가지. 외국인 120,000동(내원교 등 포함)','3일차','lantern','hoian-old'],
+['호이안','내원교','Chùa Cầu','2024년 복원을 마친 지붕 덮인 일본교. 양 끝에 계단','3일차','lantern','chua-cau'],
+['호이안','등불 야경','Đèn lồng','해가 지면 골목과 강을 채우는 등불. 19:00~21:30이 가장 예뻐요','3일차','lantern','lanterns'],
+['호이안','소원배','Thả đèn hoa đăng','강 위에서 소원초 띄우기. 한 척 최대 5명, 15~20분','3일차 (맑은 날)','lantern','lantern-boat'],
+['호이안','야시장','Chợ đêm','응우옌호앙 거리. 반짱느엉·구운 바나나 같은 간식 1.5만~5만 동','3일차','market','night-market'],
+['호이안','바구니배','Thúng chai','껌탄 코코넛 숲 대나무 배. 45~60분','','sea','basket-boat'],
+['호이안','미선 유적','Mỹ Sơn','참파 왕국 사원 유적. 외국인 150,000동, 차로 1시간 넘게','','temple','my-son'],
 ];
 /* 예산: 1만 동 = 530원. 금액은 원, 동은 '만 동' 단위 */
 const RATE=530,won=m=>Math.round(m*RATE);
@@ -382,21 +391,22 @@ const $=s=>document.querySelector(s);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 const fullDate=D=>{const[m,d]=D.date.split('/');return `${+m}월 ${+d}일 ${D.wd}요일`};
-const TH=e=>e[3]?`<img class="th" src="img/${e[3]}.jpg" alt="" loading="lazy" width="56" height="56">`:`<span class="th"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO.cup}</svg></span>`;
+const TH=e=>e[3]&&HAS.has(e[3])?`<img class="th" src="img/${e[3]}.jpg" alt="" loading="lazy" width="56" height="56">`:`<span class="th"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[e[4]||'food']}</svg></span>`;
 const eatHTML=l=>{const t=l.some(e=>e[3]);return `<p class="lbl">꼭 먹을 것</p><ul class="eat${t?' wt':''}">${l.map(e=>t?`<li>${TH(e)}<div><b>${e[0]}</b>${e[1]?`<span class="vn">${e[1]}</span>`:''}${e[2]?`<em>${e[2]}</em>`:''}</div></li>`:`<li><div><b>${e[0]}</b>${e[1]?`<span class="vn">${e[1]}</span>`:''}</div>${e[2]?`<em>${e[2]}</em>`:''}</li>`).join('')}</ul>`};
 const opt=o=>`<div class="opt"><div class="oh"><div><b>${o.h}</b><span class="vn">${o.vn}</span></div><a class="mini" href="${o.u||M(o.q)}" target="_blank" rel="noopener">지도</a></div><p>${o.d}</p><p class="om">${o.m}</p></div>`;
 const dayHTML=D=>{return `
 <div class="sec hero"><p class="date">${fullDate(D)}</p><h2>${D.d}일차 · ${D.theme}</h2><p class="goal">${D.goal}</p></div>
-<div class="sec"><h3 class="h">하루 일정</h3><ol class="tl">${D.items.map(it=>`<li><div class="tm">${it.t}</div><div><h3>${it.h}</h3>${it.vn?`<div class="vn">${it.vn}</div>`:''}${it.s?`<p class="sub">${it.s}</p>`:''}${(it.k||it.img||it.why||it.eat||it.meta||it.q||it.opts)?`<div class="card">${it.img?`<div class="ph"><img src="${it.img}" alt="${it.h.replace(/^저녁 · /,'')} 대표 음식" loading="lazy"></div>`:it.k?pic(it.k):''}<div class="cb">
+<div class="sec"><h3 class="h">하루 일정</h3><ol class="tl">${D.items.map(it=>`<li><div class="tm">${it.t}</div><div><h3>${it.h}</h3>${it.vn?`<div class="vn">${it.vn}</div>`:''}${it.s?`<p class="sub">${it.s}</p>`:''}${(it.k||it.ph||it.why||it.eat||it.meta||it.q||it.opts)?`<div class="card">${it.ph&&HAS.has(it.ph)?PH(it.ph,it.h.replace(/^(저녁|점심) · /,'')+' 사진'):''}<div class="cb">
 ${it.dn?`<p class="dn">${it.dn}</p>`:''}${it.why?`<p class="why">${it.why}</p>`:''}${it.about?`<p class="why">${it.about}</p>`:''}
-${it.opts?`<p class="lbl">둘 중 한 곳 · 둘 다 안터이에서 걸어서 1~2분</p>${it.opts.map(opt).join('')}`:''}
+${it.opts?`<p class="lbl">둘 중 한 곳 · 둘 다 안터이에서 걸어서 3분 안쪽</p>${it.opts.map(opt).join('')}`:''}
 ${it.eat?eatHTML(it.eat):''}
 ${it.meta?`<p class="info">${it.meta}</p>`:''}
 ${it.tip?`<p class="box"><b>${it.tip[0]}</b>${it.tip[1]}</p>`:''}${it.rain?`<p class="box"><b>비 오면</b>${it.rain}</p>`:''}${it.alt?`<p class="box alt"><b>안 되면</b>${it.alt}</p>`:''}
-${it.q?`<a class="map" href="${M(it.q)}" target="_blank" rel="noopener">${it.ql||'지도에서 보기'}</a>`:''}</div></div>`:''}</div></li>`).join('')}</ol></div>
+${it.q?`<div class="btns"><a class="map" href="${M(it.q)}" target="_blank" rel="noopener">지도에서 보기</a><a class="map" href="${G(it.g||it.q)}" target="_blank" rel="noopener">구글 최신 사진</a></div>`:''}</div></div>`:''}</div></li>`).join('')}</ol></div>
 <div class="sec"><h3 class="h">비 오는 날</h3><p class="dayrain">${D.rain}</p></div>`};
 
-const tile=r=>`<div class="card">${pic(r[5],1)}<div class="cb"><h3>${r[1]}</h3>${r[2]?`<div class="vn">${r[2]}</div>`:''}<p>${r[3]}</p><span class="w${r[4]?'':' no'}">${r[4]||'이번 일정엔 없음'}</span></div></div>`;
+const CITY={'다낭':' Đà Nẵng','호이안':' Hội An'};
+const tile=r=>`<div class="card">${r[6]&&HAS.has(r[6])?PH(r[6],r[1]+' 사진'):pic(r[5],1)}<div class="cb"><h3>${r[1]}</h3>${r[2]?`<div class="vn">${r[2]}</div>`:''}<p>${r[3]}</p><span class="w${r[4]?'':' no'}">${r[4]||'이번 일정엔 없음'}</span><a class="gl" href="${G(r[7]||(r[2]||r[1])+(CITY[r[0]]||''))}" target="_blank" rel="noopener">구글 최신 사진</a></div></div>`;
 const filt=(box,grid,rows,cats)=>{let cur='전체';const draw=()=>{box.innerHTML=['전체',...cats].map(c=>`<button aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');grid.innerHTML=rows.filter(r=>cur==='전체'||r[0]===cur).map(tile).join('')};box.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;draw()}});draw()};
 filt($('#ff'),$('#fg'),FOOD,[...new Set(FOOD.map(r=>r[0]))]);
 filt($('#pf'),$('#pg'),PLACE,['다낭','호이안']);
